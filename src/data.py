@@ -19,7 +19,7 @@ from .config import (AGGREGATES, COLUMNS, COUNTRIES, END_YEAR, INDICATORS,
 API = "https://api.worldbank.org/v2/country/{countries}/indicator/{indicator}"
 
 
-def fetch_indicator(code: str, countries: list[str], session=None, retries: int = 4) -> tuple[list[dict], str]:
+def fetch_indicator(code: str, countries: list[str], session=None, retries: int = 8) -> tuple[list[dict], str]:
     """Toutes les observations d'un indicateur (format long) + date de mise à jour."""
     session = session or requests.Session()
     url = API.format(countries=";".join(countries), indicator=code)
@@ -33,7 +33,7 @@ def fetch_indicator(code: str, countries: list[str], session=None, retries: int 
         except (requests.RequestException, ValueError) as error:
             if attempt == retries:
                 raise RuntimeError(f"Échec du téléchargement de {code} après {retries} essais") from error
-            wait = 5 * attempt
+            wait = min(10 * attempt, 60)
             print(f"  {code} : essai {attempt} échoué ({type(error).__name__}), nouvel essai dans {wait} s")
             time.sleep(wait)
     if len(payload) < 2 or payload[1] is None:

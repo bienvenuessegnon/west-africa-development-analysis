@@ -52,4 +52,5 @@ def test_committed_snapshot_covers_16_countries():
     countries = panel[~panel["is_aggregate"]]
     assert set(countries["iso3"]) == set(COUNTRIES)
     assert not panel.duplicated(["iso3", "year"]).any()
-    assert countries["life_expectancy"].between(30, 90).all()
+    # espérance de vie complète jusqu'en 2024 (2025 : pas encore publiée)
+    assert countries.loc[countries.year <= 2024, "life_expectancy"].between(30, 90).all()

@@ -2,24 +2,24 @@
   "source": "World Bank, World Development Indicators (API v2)",
   "api": "https://api.worldbank.org/v2/",
   "license": "CC BY 4.0 — https://datacatalog.worldbank.org/public-licenses",
-  "downloaded_utc": "2026-11-10T08:54:12Z",
+  "downloaded_utc": "2026-11-14T23:17:38Z",
   "wdi_last_updated": {
-    "SP.DYN.LE00.IN": "2026-10-08",
-    "NY.GDP.PCAP.KD": "2026-10-08",
-    "NY.GDP.MKTP.KD.ZG": "2026-10-08",
-    "SP.POP.TOTL": "2026-10-08",
-    "SP.URB.TOTL.IN.ZS": "2026-10-08",
-    "SP.DYN.TFRT.IN": "2026-10-08",
-    "SH.DYN.MORT": "2026-10-08",
-    "EG.ELC.ACCS.ZS": "2026-10-08",
-    "IT.NET.USER.ZS": "2026-10-08",
-    "IT.CEL.SETS.P2": "2026-10-08",
-    "SH.H2O.BASW.ZS": "2026-10-08",
-    "SE.PRM.CMPT.ZS": "2026-10-08"
+    "SP.DYN.LE00.IN": "2026-11-11",
+    "NY.GDP.PCAP.KD": "2026-11-11",
+    "NY.GDP.MKTP.KD.ZG": "2026-11-11",
+    "SP.POP.TOTL": "2026-11-11",
+    "SP.URB.TOTL.IN.ZS": "2026-11-11",
+    "SP.DYN.TFRT.IN": "2026-11-11",
+    "SH.DYN.MORT": "2026-11-11",
+    "EG.ELC.ACCS.ZS": "2026-11-11",
+    "IT.NET.USER.ZS": "2026-11-11",
+    "IT.CEL.SETS.P2": "2026-11-11",
+    "SH.H2O.BASW.ZS": "2026-11-11",
+    "SE.PRM.CMPT.ZS": "2026-11-11"
   },
   "years": [
     1990,
-    2024
+    2025
   ],
   "countries": {
     "BEN": "Bénin",

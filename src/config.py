@@ -9,7 +9,7 @@ RAW_FILE = RAW_DIR / "wdi_west_africa_long.csv"
 META_FILE = RAW_DIR / "metadata.json"
 PANEL_FILE = PROCESSED_DIR / "panel.csv"
 
-START_YEAR, END_YEAR = 1990, 2024
+START_YEAR, END_YEAR = 1990, 2025
 
 # Afrique de l'Ouest (sous-région des Nations unies, 16 pays) : code ISO3 -> nom français
 COUNTRIES = {

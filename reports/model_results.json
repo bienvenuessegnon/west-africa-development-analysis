@@ -3,7 +3,7 @@
     "Référence : dernière valeur connue": 0.8544999999999989,
     "Référence : tendance par pays": 0.16267401960785488,
     "Régression ridge": 1.7924464847962422,
-    "Forêt aléatoire": 1.5140796122523064,
+    "Forêt aléatoire": 1.5140796122523001,
     "Tendance par pays + correction ridge": 0.21241907847580865
   },
   "n_rows": 391,
@@ -30,9 +30,9 @@
     },
     {
       "modele": "Forêt aléatoire",
-      "MAE": 2.247955058444458,
-      "RMSE": 3.079946536195561,
-      "R2": 0.6179187378036886
+      "MAE": 2.2479550584444543,
+      "RMSE": 3.079946536195559,
+      "R2": 0.617918737803689
     },
     {
       "modele": "Tendance par pays + correction ridge",
@@ -62,9 +62,9 @@
     },
     {
       "modele": "Forêt aléatoire",
-      "MAE": 2.565026767919944,
+      "MAE": 2.5650267679199414,
       "RMSE": 3.420831367561855,
-      "R2": 0.47856882078785734
+      "R2": 0.47856882078785745
     },
     {
       "modele": "Tendance par pays + correction ridge",
@@ -88,9 +88,9 @@
     },
     {
       "modele": "Forêt aléatoire",
-      "MAE": 4.5716231451530245,
-      "RMSE": 6.245172129233031,
-      "R2": -0.13479794240212395
+      "MAE": 4.571623145153025,
+      "RMSE": 6.24517212923303,
+      "R2": -0.13479794240212373
     }
   ],
   "importance": [
