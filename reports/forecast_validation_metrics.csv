@@ -1,0 +1,31 @@
+indicator,methode,MAE,MAPE,MAE_h10,n
+life_expectancy,Dernière valeur,2.603,4.4694,4.3255,160
+life_expectancy,Dérive,1.3523,2.3304,2.5753,160
+life_expectancy,Tendance linéaire,1.8016,3.1358,2.9112,160
+life_expectancy,ETS amorti,1.2076,2.1058,2.2956,160
+life_expectancy,Combinaison ETS + dérive,1.1357,1.9708,2.1741,160
+gdp_pc,Dernière valeur,143.5021,10.0527,246.9512,160
+gdp_pc,Dérive,135.2727,10.4923,285.1727,160
+gdp_pc,Tendance linéaire,187.6937,12.384,347.3215,160
+gdp_pc,ETS amorti,127.7085,9.3935,213.4239,160
+gdp_pc,Combinaison ETS + dérive,128.6515,9.5817,248.7793,160
+under5_mortality,Dernière valeur,23.7544,24.6289,38.4063,160
+under5_mortality,Dérive,7.9906,8.9391,12.1377,160
+under5_mortality,Tendance linéaire,12.478,13.8663,15.4358,160
+under5_mortality,ETS amorti,15.2704,16.5862,19.9784,160
+under5_mortality,Combinaison ETS + dérive,11.3238,12.4612,15.014,160
+internet,Dernière valeur,4.0244,60.6156,9.924,160
+internet,Dérive,2.9201,52.9895,7.8908,160
+internet,Tendance linéaire,3.0383,59.1987,8.12,160
+internet,ETS amorti,6.6146,80.6923,13.7507,160
+internet,Combinaison ETS + dérive,3.9827,59.5743,10.403,160
+population,Dernière valeur,2866610.8188,13.6679,5408243.625,160
+population,Dérive,293992.5667,2.3822,536591.1151,160
+population,Tendance linéaire,426694.9133,2.9811,680881.5521,160
+population,ETS amorti,971840.1929,5.296,1809865.5327,160
+population,Combinaison ETS + dérive,616433.2416,3.6429,1138223.9381,160
+electricity,Dernière valeur,8.1,19.7328,14.5714,70
+electricity,Dérive,3.7003,8.9247,5.8014,70
+electricity,Tendance linéaire,3.0487,8.8027,4.2194,70
+electricity,ETS amorti,5.029,11.6388,8.7785,70
+electricity,Combinaison ETS + dérive,3.6131,8.2928,5.3992,70

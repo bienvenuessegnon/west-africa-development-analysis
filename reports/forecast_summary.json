@@ -1,0 +1,73 @@
+{
+  "validation_origin": 2004,
+  "backtest_origin": 2014,
+  "horizon": 10,
+  "selected_method": "Combinaison ETS + dérive",
+  "mean_rank_validation": {
+    "Combinaison ETS + dérive": 2.0,
+    "Dérive": 2.167,
+    "Tendance linéaire": 3.0,
+    "ETS amorti": 3.333,
+    "Dernière valeur": 4.5
+  },
+  "n_points": {
+    "validation": 870,
+    "backtest": 950
+  },
+  "benin_2034": {
+    "life_expectancy": {
+      "last_observed_year": 2024.0,
+      "last_observed_value": 60.961,
+      "mean": 62.52102710365545,
+      "lo80": 60.257535188152175,
+      "hi80": 64.78451901915872,
+      "lo95": 56.86191537986758,
+      "hi95": 68.18013882744332
+    },
+    "gdp_pc": {
+      "last_observed_year": 2025.0,
+      "last_observed_value": 1397.75362076916,
+      "mean": 1787.0255258720274,
+      "lo80": 1383.384675643356,
+      "hi80": 2308.439789990479,
+      "lo95": 1263.3951976600101,
+      "hi95": 2527.681153160107
+    },
+    "under5_mortality": {
+      "last_observed_year": 2024.0,
+      "last_observed_value": 74.7,
+      "mean": 57.07568260947603,
+      "lo80": 45.57784150957455,
+      "hi80": 71.4740636555444,
+      "lo95": 42.45081929761825,
+      "hi95": 76.73900290354159
+    },
+    "electricity": {
+      "last_observed_year": 2024.0,
+      "last_observed_value": 59.0,
+      "mean": 67.7564833644196,
+      "lo80": 54.343828456618496,
+      "hi80": 78.76827952532733,
+      "lo95": 50.152928137513406,
+      "hi95": 81.44349672579193
+    },
+    "internet": {
+      "last_observed_year": 2024.0,
+      "last_observed_value": 33.98379898,
+      "mean": 59.91983341517423,
+      "lo80": 21.46727682667866,
+      "hi80": 89.10234008298237,
+      "lo95": 8.264624459966944,
+      "hi95": 96.12526785847567
+    },
+    "population": {
+      "last_observed_year": 2025.0,
+      "last_observed_value": 14814460.0,
+      "mean": 18657963.947401542,
+      "lo80": 17553419.608172465,
+      "hi80": 19832011.450376272,
+      "lo95": 16923111.76636491,
+      "hi95": 20570662.38576949
+    }
+  }
+}

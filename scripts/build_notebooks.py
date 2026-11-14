@@ -105,6 +105,49 @@ MODEL = [
            "- Limites : 16 pays seulement, données estimées et révisées par la Banque mondiale, choc de la COVID-19 (2020–2021) dans le test, corrélation ≠ causalité."),
 ]
 
+FORECAST = [
+    ("md", "# 03 — Prévisions 2025–2034\n\n"
+           "Objectif : projeter sur dix ans six indicateurs clés des 16 pays (espérance de vie, PIB par habitant, "
+           "mortalité des moins de 5 ans, accès à l'électricité, Internet, population), avec des **intervalles de prédiction** "
+           "et une évaluation honnête par backtest.\n\n"
+           "**Méthodes** (pays par pays, sur une échelle transformée) : `log` pour les grandeurs positives, `logit` pour les "
+           "pourcentages (les prévisions restent entre 0 et 100 % et ralentissent près de la saturation), identité pour "
+           "l'espérance de vie.\n"
+           "- références : dernière valeur connue, dérive (marche aléatoire avec dérive), tendance linéaire ;\n"
+           "- lissage exponentiel à tendance amortie ETS(A,Ad,N) (statsmodels) ;\n"
+           "- combinaison : moyenne ETS amorti + dérive.\n\n"
+           "**Protocole sans fuite** : (1) validation — données ≤ 2004, prévision 2005–2014, choix de la méthode et "
+           "estimation des intervalles ; (2) backtest — données ≤ 2014, prévision 2015–2024 ; (3) prévision finale jusqu'en 2034."),
+    ("code", SETUP + "from src import forecast as fc\nfrom src import plots_forecast as pf\n"
+             "res = fc.run(panel, make_figures=False)\nprint('Méthode retenue :', res['method'])\n"
+             "pd.Series(res['summary']['mean_rank_validation'], name='rang moyen (validation, MAPE)').to_frame()"),
+    ("md", "## 1. Validation (origine 2004) — erreur absolue moyenne en %"),
+    ("code", "res['validation_metrics'].pivot(index='methode', columns='indicator', values='MAPE').loc[fc.METHODS].round(2)"),
+    ("md", "## 2. Backtest : prévisions faites en 2014, comparées aux valeurs 2015–2024"),
+    ("code", "m = res['metrics']\nm.pivot(index='methode', columns='indicator', values='MAPE').loc[fc.METHODS].round(2)"),
+    ("code", "m.pivot(index='methode', columns='indicator', values='MAE').loc[fc.METHODS].round(2)"),
+    ("code", "pf.backtest_by_horizon(res['by_horizon']);"),
+    ("md", "### Couverture des intervalles (hors échantillon)\n"
+           "Intervalles construits avec les erreurs de la validation 2005–2014, vérifiés sur 2015–2024 : "
+           "une couverture proche de 80 % et 95 % indique des intervalles bien calibrés."),
+    ("code", "res['coverage'].round(1)"),
+    ("md", "## 3. Prévisions jusqu'en 2034"),
+    ("code", "f = res['forecasts']\nben = f[(f.iso3 == 'BEN') & (f.year.isin([2030, 2034]))]\n"
+             "ben.pivot_table(index='indicator', columns='year', values=['mean', 'lo80', 'hi80', 'lo95', 'hi95']).round(1)"),
+    ("code", "pf.fan_benin(panel, f);"),
+    ("code", "pf.small_multiples(panel, f, 'life_expectancy');"),
+    ("code", "pf.small_multiples(panel, f, 'electricity');"),
+    ("code", "pf.ranking_2034(f, 'life_expectancy');\n"
+             "rank = f[(f.indicator == 'life_expectancy') & (f.year == 2034)].sort_values('mean', ascending=False)\n"
+             "rank.assign(rang=range(1, len(rank) + 1))[['rang', 'country', 'last_observed_value', 'mean', 'lo80', 'hi80']].round(1)"),
+    ("md", "## Limites\n"
+           "- Ce sont des **extrapolations de tendances**, pas des scénarios : aucun choc (crise, conflit, épidémie, "
+           "changement de politique) n'est modélisé, et l'incertitude réelle à 10 ans est probablement sous-estimée.\n"
+           "- Les intervalles reposent sur ~16 pays × 2 origines : leurs bornes extrêmes (95 %) sont imprécises.\n"
+           "- Les séries WDI comportent des ruptures (enquêtes, révisions) : par exemple, le lissage ETS atténue les sauts récents.\n"
+           "- Les pays sont prévus indépendamment : aucune cohérence régionale imposée."),
+]
+
 
 def build(name, cells):
     nb = nbf.v4.new_notebook()
@@ -118,3 +161,4 @@ def build(name, cells):
 if __name__ == "__main__":
     build("01_exploration.ipynb", EDA)
     build("02_modelisation.ipynb", MODEL)
+    build("03_previsions.ipynb", FORECAST)

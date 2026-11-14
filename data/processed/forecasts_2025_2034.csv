@@ -1,0 +1,929 @@
+iso3,country,indicator,year,last_observed_year,last_observed_value,mean,lo80,hi80,lo95,hi95,method,transform
+BEN,Bénin,life_expectancy,2025,2024,60.961,61.1073,60.7783,61.4363,60.3753,61.8393,Combinaison ETS + dérive,identity
+BEN,Bénin,life_expectancy,2026,2024,60.961,61.2716,60.7904,61.7528,59.8294,62.7137,Combinaison ETS + dérive,identity
+BEN,Bénin,life_expectancy,2027,2024,60.961,61.4339,60.682,62.1858,59.5355,63.3322,Combinaison ETS + dérive,identity
+BEN,Bénin,life_expectancy,2028,2024,60.961,61.5943,60.6144,62.5742,59.0871,64.1014,Combinaison ETS + dérive,identity
+BEN,Bénin,life_expectancy,2029,2024,60.961,61.7528,60.3962,63.1095,58.9001,64.6056,Combinaison ETS + dérive,identity
+BEN,Bénin,life_expectancy,2030,2024,60.961,61.9097,59.9954,63.8239,58.757,65.0624,Combinaison ETS + dérive,identity
+BEN,Bénin,life_expectancy,2031,2024,60.961,62.0648,59.8914,64.2383,58.1792,65.9505,Combinaison ETS + dérive,identity
+BEN,Bénin,life_expectancy,2032,2024,60.961,62.2184,59.9549,64.4819,57.7557,66.6812,Combinaison ETS + dérive,identity
+BEN,Bénin,life_expectancy,2033,2024,60.961,62.3705,60.107,64.6339,57.1109,67.63,Combinaison ETS + dérive,identity
+BEN,Bénin,life_expectancy,2034,2024,60.961,62.521,60.2575,64.7845,56.8619,68.1801,Combinaison ETS + dérive,identity
+BEN,Bénin,gdp_pc,2026,2025,1397.7536,1438.6211,1331.9687,1553.8134,1301.5884,1590.0809,Combinaison ETS + dérive,log
+BEN,Bénin,gdp_pc,2027,2025,1397.7536,1480.0953,1360.6624,1610.0115,1284.8375,1705.0265,Combinaison ETS + dérive,log
+BEN,Bénin,gdp_pc,2028,2025,1397.7536,1522.1708,1344.7055,1723.0567,1284.924,1803.2225,Combinaison ETS + dérive,log
+BEN,Bénin,gdp_pc,2029,2025,1397.7536,1564.8436,1355.5771,1806.4156,1315.7414,1861.1071,Combinaison ETS + dérive,log
+BEN,Bénin,gdp_pc,2030,2025,1397.7536,1608.1098,1393.0573,1856.361,1313.5692,1968.6951,Combinaison ETS + dérive,log
+BEN,Bénin,gdp_pc,2031,2025,1397.7536,1651.9653,1376.4411,1982.6414,1260.4408,2165.107,Combinaison ETS + dérive,log
+BEN,Bénin,gdp_pc,2032,2025,1397.7536,1696.4058,1375.5065,2092.1693,1259.2977,2285.2361,Combinaison ETS + dérive,log
+BEN,Bénin,gdp_pc,2033,2025,1397.7536,1741.4272,1408.1656,2153.5598,1271.0491,2385.8786,Combinaison ETS + dérive,log
+BEN,Bénin,gdp_pc,2034,2025,1397.7536,1787.0255,1383.3847,2308.4398,1263.3952,2527.6812,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2025,2024,74.7,72.6189,69.595,75.7742,67.0579,78.6411,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2026,2024,74.7,70.6162,66.099,75.4421,62.3621,79.9629,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2027,2024,74.7,68.6905,63.2426,74.6076,58.3015,80.9307,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2028,2024,74.7,66.8379,60.0952,74.337,55.1533,80.9979,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2029,2024,74.7,65.0549,57.39,73.7436,52.3952,80.7734,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2030,2024,74.7,63.3383,54.4202,73.7179,50.197,79.92,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2031,2024,74.7,61.685,51.7593,73.5142,48.4078,78.6038,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2032,2024,74.7,60.0919,49.4062,73.0888,46.2478,78.0803,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2033,2024,74.7,58.5564,47.4213,72.3062,44.3198,77.366,Combinaison ETS + dérive,log
+BEN,Bénin,under5_mortality,2034,2024,74.7,57.0757,45.5778,71.4741,42.4508,76.739,Combinaison ETS + dérive,log
+BEN,Bénin,electricity,2025,2024,59.0,55.6122,49.8209,61.2548,46.0424,64.7829,Combinaison ETS + dérive,logit
+BEN,Bénin,electricity,2026,2024,59.0,57.0647,51.2971,62.6468,47.5126,66.1182,Combinaison ETS + dérive,logit
+BEN,Bénin,electricity,2027,2024,59.0,58.4951,52.7605,64.0085,48.9767,67.4192,Combinaison ETS + dérive,logit
+BEN,Bénin,electricity,2028,2024,59.0,59.9015,53.2779,66.1822,50.4323,68.685,Combinaison ETS + dérive,logit
+BEN,Bénin,electricity,2029,2024,59.0,61.2823,54.7143,67.4642,51.8771,69.9153,Combinaison ETS + dérive,logit
+BEN,Bénin,electricity,2030,2024,59.0,62.6359,56.1332,68.712,53.251,71.1573,Combinaison ETS + dérive,logit
+BEN,Bénin,electricity,2031,2024,59.0,63.9612,57.5327,69.9253,51.4326,74.839,Combinaison ETS + dérive,logit
+BEN,Bénin,electricity,2032,2024,59.0,65.257,57.831,72.0083,52.8468,75.8911,Combinaison ETS + dérive,logit
+BEN,Bénin,electricity,2033,2024,59.0,66.5224,58.3058,73.8461,51.7837,78.6162,Combinaison ETS + dérive,logit
+BEN,Bénin,electricity,2034,2024,59.0,67.7565,54.3438,78.7683,50.1529,81.4435,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2025,2024,33.9838,36.7671,26.9726,47.7908,17.9686,60.6837,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2026,2024,33.9838,39.5183,27.0143,53.5626,15.1179,70.5626,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2027,2024,33.9838,42.2335,24.8815,61.7405,13.9826,76.6802,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2028,2024,33.9838,44.9089,26.971,64.2767,15.3438,78.5698,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2029,2024,33.9838,47.5412,27.5075,68.3988,14.2974,83.117,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2030,2024,33.9838,50.1266,25.8026,74.3908,13.4275,86.6898,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2031,2024,33.9838,52.6612,24.8418,78.921,13.7621,88.5775,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2032,2024,33.9838,55.1411,20.4657,85.448,11.0967,92.3695,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2033,2024,33.9838,57.562,20.5492,87.6744,9.1106,94.8331,Combinaison ETS + dérive,logit
+BEN,Bénin,internet,2034,2024,33.9838,59.9198,21.4673,89.1023,8.2646,96.1253,Combinaison ETS + dérive,logit
+BEN,Bénin,population,2026,2025,14814460.0,15212761.5062,15068324.6935,15358582.8121,14923126.6773,15508017.6995,Combinaison ETS + dérive,log
+BEN,Bénin,population,2027,2025,14814460.0,15618086.4322,15368965.9768,15871244.9602,15086572.011,16168326.6169,Combinaison ETS + dérive,log
+BEN,Bénin,population,2028,2025,14814460.0,16030503.8167,15675380.8862,16393671.9932,15247301.5339,16853936.5505,Combinaison ETS + dérive,log
+BEN,Bénin,population,2029,2025,14814460.0,16450083.8064,15979463.512,16934564.6074,15466652.6837,17496045.3803,Combinaison ETS + dérive,log
+BEN,Bénin,population,2030,2025,14814460.0,16876897.7446,16282788.2989,17492684.4378,15748984.8064,18085589.7051,Combinaison ETS + dérive,log
+BEN,Bénin,population,2031,2025,14814460.0,17311018.2113,16573906.521,18080912.3747,16047846.3152,18673617.9812,Combinaison ETS + dérive,log
+BEN,Bénin,population,2032,2025,14814460.0,17752519.062,16911652.2172,18635194.7758,16271331.6396,19368539.7132,Combinaison ETS + dérive,log
+BEN,Bénin,population,2033,2025,14814460.0,18201475.4666,17242339.3201,19213965.287,16547793.7044,20020415.717,Combinaison ETS + dérive,log
+BEN,Bénin,population,2034,2025,14814460.0,18657963.9474,17553419.6082,19832011.4504,16923111.7664,20570662.3858,Combinaison ETS + dérive,log
+BFA,Burkina Faso,life_expectancy,2025,2024,61.292,61.62,61.291,61.949,60.888,62.352,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,life_expectancy,2026,2024,61.292,61.9433,61.4621,62.4245,60.5012,63.3855,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,life_expectancy,2027,2024,61.292,62.2637,61.5118,63.0156,60.3653,64.1621,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,life_expectancy,2028,2024,61.292,62.5812,61.6013,63.5611,60.0741,65.0883,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,life_expectancy,2029,2024,61.292,62.8959,61.5392,64.2525,60.0431,65.7486,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,life_expectancy,2030,2024,61.292,63.2078,61.2935,65.122,60.0551,66.3604,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,life_expectancy,2031,2024,61.292,63.5169,61.3435,65.6904,59.6313,67.4026,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,life_expectancy,2032,2024,61.292,63.8235,61.56,66.0869,59.3607,68.2862,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,life_expectancy,2033,2024,61.292,64.1274,61.8639,66.3909,58.8678,69.3869,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,life_expectancy,2034,2024,61.292,64.4287,62.1652,66.6922,58.7696,70.0878,Combinaison ETS + dérive,identity
+BFA,Burkina Faso,gdp_pc,2026,2025,786.9664,802.7968,743.2813,867.0777,726.3281,887.3162,Combinaison ETS + dérive,log
+BFA,Burkina Faso,gdp_pc,2027,2025,786.9664,819.2523,753.1446,891.1627,711.1746,943.7548,Combinaison ETS + dérive,log
+BFA,Burkina Faso,gdp_pc,2028,2025,786.9664,835.912,738.4556,946.2301,705.6261,990.2538,Combinaison ETS + dérive,log
+BFA,Burkina Faso,gdp_pc,2029,2025,786.9664,852.7773,738.7353,984.4243,717.0265,1014.229,Combinaison ETS + dérive,log
+BFA,Burkina Faso,gdp_pc,2030,2025,786.9664,869.8496,753.5246,1004.1323,710.5284,1064.8954,Combinaison ETS + dérive,log
+BFA,Burkina Faso,gdp_pc,2031,2025,786.9664,887.1307,739.1701,1064.7089,676.8761,1162.6957,Combinaison ETS + dérive,log
+BFA,Burkina Faso,gdp_pc,2032,2025,786.9664,904.6222,733.5001,1115.6663,671.5307,1218.6208,Combinaison ETS + dérive,log
+BFA,Burkina Faso,gdp_pc,2033,2025,786.9664,922.3256,745.8177,1140.6066,673.1956,1263.6514,Combinaison ETS + dérive,log
+BFA,Burkina Faso,gdp_pc,2034,2025,786.9664,940.2428,727.8673,1214.5847,664.7349,1329.9385,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2025,2024,74.9,72.6661,69.6402,75.8235,67.1014,78.6922,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2026,2024,74.9,70.5215,66.0103,75.3409,62.2784,79.8556,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2027,2024,74.9,68.4618,63.032,74.3592,58.1074,80.6612,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2028,2024,74.9,66.4827,59.7759,73.942,54.8603,80.5675,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2029,2024,74.9,64.5805,56.9714,73.2057,52.0131,80.1843,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2030,2024,74.9,62.7512,53.9158,73.0346,49.7317,79.1792,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2031,2024,74.9,60.9916,51.1774,72.6878,47.8637,77.7202,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2032,2024,74.9,59.2981,48.7536,72.1233,45.6369,77.0489,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2033,2024,74.9,57.6678,46.7017,71.209,43.6473,76.1921,Combinaison ETS + dérive,log
+BFA,Burkina Faso,under5_mortality,2034,2024,74.9,56.0977,44.7969,70.2494,41.7234,75.4241,Combinaison ETS + dérive,log
+BFA,Burkina Faso,electricity,2025,2024,34.0,28.7472,24.2267,33.7357,21.5554,37.2006,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,electricity,2026,2024,34.0,29.7943,25.1673,34.8756,22.423,38.3897,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,electricity,2027,2024,34.0,30.8557,26.1252,36.0251,23.309,39.5847,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,electricity,2028,2024,34.0,31.9304,26.366,38.0622,24.2129,40.7841,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,electricity,2029,2024,34.0,33.0174,27.3396,39.2375,25.1341,41.9865,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,electricity,2030,2024,34.0,34.1155,28.3288,40.4177,26.0272,43.2479,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,electricity,2031,2024,34.0,35.2237,29.3327,41.6014,24.4977,47.6802,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,electricity,2032,2024,34.0,36.3409,29.4191,43.8788,25.4082,48.8943,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,electricity,2033,2024,34.0,37.4659,29.6587,45.9847,24.4611,52.5727,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,electricity,2034,2024,34.0,38.5975,26.2566,52.6013,23.1342,56.7638,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2025,2024,28.2527,32.0187,23.0285,42.5774,15.0694,55.5605,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2026,2024,28.2527,35.9895,24.1561,49.8126,13.2892,67.3485,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2027,2024,28.2527,40.1158,23.2832,59.6548,12.9636,75.0802,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2028,2024,28.2527,44.3408,26.5205,63.7471,15.0475,78.1802,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2029,2024,28.2527,48.6035,28.3642,69.3114,14.8268,83.7058,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2030,2024,28.2527,52.8419,27.9384,76.4069,14.7425,87.8952,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2031,2024,28.2527,56.9967,28.2539,81.6878,15.9759,90.2336,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2032,2024,28.2527,61.0143,24.6773,88.2023,13.7127,93.9071,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2033,2024,28.2527,64.8496,26.0244,90.6325,11.9983,96.1486,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,internet,2034,2024,28.2527,68.4667,28.4183,92.2329,11.5705,97.2995,Combinaison ETS + dérive,logit
+BFA,Burkina Faso,population,2026,2025,24074580.0,24674796.8624,24440523.2223,24911316.1229,24205014.9255,25153696.5408,Combinaison ETS + dérive,log
+BFA,Burkina Faso,population,2027,2025,24074580.0,25284505.7943,24881198.5374,25694350.3868,24424023.9728,26175303.2169,Combinaison ETS + dérive,log
+BFA,Burkina Faso,population,2028,2025,24074580.0,25903786.2463,25329940.9956,26490631.8579,24638205.0298,27234376.0872,Combinaison ETS + dérive,log
+BFA,Burkina Faso,population,2029,2025,24074580.0,26532719.3271,25773645.007,27314149.5778,24946520.6024,28219774.858,Combinaison ETS + dérive,log
+BFA,Burkina Faso,population,2030,2025,24074580.0,27171387.7641,26214886.2574,28162789.1031,25355475.8429,29117351.9125,Combinaison ETS + dérive,log
+BFA,Burkina Faso,population,2031,2025,24074580.0,27819875.9503,26635291.9162,29057143.4442,25789880.6592,30009657.9785,Combinaison ETS + dérive,log
+BFA,Burkina Faso,population,2032,2025,24074580.0,28478269.9889,27129366.6052,29894242.4039,26102175.9161,31070661.0885,Combinaison ETS + dérive,log
+BFA,Burkina Faso,population,2033,2025,24074580.0,29146657.7386,27610759.5616,30767993.0151,26498559.4336,32059390.2269,Combinaison ETS + dérive,log
+BFA,Burkina Faso,population,2034,2025,24074580.0,29825128.8573,28059492.6207,31701867.2924,27051932.9184,32882615.5986,Combinaison ETS + dérive,log
+CPV,Cabo Verde,life_expectancy,2025,2024,76.224,76.5361,76.2071,76.8651,75.8041,77.2682,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,life_expectancy,2026,2024,76.224,76.8406,76.3594,77.3218,75.3985,78.2828,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,life_expectancy,2027,2024,76.224,77.1426,76.3908,77.8945,75.2443,79.041,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,life_expectancy,2028,2024,76.224,77.4423,76.4624,78.4222,74.9351,79.9494,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,life_expectancy,2029,2024,76.224,77.7395,76.3829,79.0962,74.8868,80.5923,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,life_expectancy,2030,2024,76.224,78.0345,76.1203,79.9487,74.8818,81.1872,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,life_expectancy,2031,2024,76.224,78.3272,76.1537,80.5007,74.4416,82.2128,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,life_expectancy,2032,2024,76.224,78.6177,76.3542,80.8812,74.1549,83.0804,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,life_expectancy,2033,2024,76.224,78.906,76.6425,81.1695,73.6464,84.1655,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,life_expectancy,2034,2024,76.224,79.1921,76.9286,81.4556,73.533,84.8512,Combinaison ETS + dérive,identity
+CPV,Cabo Verde,gdp_pc,2026,2025,4695.9613,4592.8519,4252.3601,4960.6074,4155.3696,5076.3929,Combinaison ETS + dérive,log
+CPV,Cabo Verde,gdp_pc,2027,2025,4695.9613,4732.4929,4350.6152,5147.8901,4108.1709,5451.6936,Combinaison ETS + dérive,log
+CPV,Cabo Verde,gdp_pc,2028,2025,4695.9613,4874.6465,4306.3263,5517.9698,4114.8801,5774.6952,Combinaison ETS + dérive,log
+CPV,Cabo Verde,gdp_pc,2029,2025,4695.9613,5019.4057,4348.1605,5794.2741,4220.3831,5969.703,Combinaison ETS + dérive,log
+CPV,Cabo Verde,gdp_pc,2030,2025,4695.9613,5166.8659,4475.9008,5964.4983,4220.5051,6325.4284,Combinaison ETS + dérive,log
+CPV,Cabo Verde,gdp_pc,2031,2025,4695.9613,5317.1244,4430.3043,6381.4604,4056.9379,6968.7563,Combinaison ETS + dérive,log
+CPV,Cabo Verde,gdp_pc,2032,2025,4695.9613,5470.2809,4435.4997,6746.4718,4060.769,7369.0409,Combinaison ETS + dérive,log
+CPV,Cabo Verde,gdp_pc,2033,2025,4695.9613,5626.4373,4549.6907,6958.0106,4106.6764,7708.6173,Combinaison ETS + dérive,log
+CPV,Cabo Verde,gdp_pc,2034,2025,4695.9613,5785.6973,4478.8644,7473.835,4090.3849,8183.6537,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2025,2024,11.1,10.6068,10.1651,11.0676,9.7945,11.4864,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2026,2024,11.1,10.1402,9.4915,10.8332,8.9549,11.4823,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2027,2024,11.1,9.6986,8.9294,10.5341,8.2318,11.4268,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2028,2024,11.1,9.2804,8.3442,10.3217,7.658,11.2465,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2029,2024,11.1,8.8842,7.8374,10.0707,7.1553,11.0307,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2030,2024,11.1,8.5085,7.3105,9.9028,6.7432,10.736,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2031,2024,11.1,8.1521,6.8404,9.7155,6.3975,10.3881,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2032,2024,11.1,7.8139,6.4244,9.5039,6.0137,10.153,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2033,2024,11.1,7.4927,6.0679,9.2521,5.6711,9.8996,Combinaison ETS + dérive,log
+CPV,Cabo Verde,under5_mortality,2034,2024,11.1,7.1876,5.7397,9.0008,5.3459,9.6638,Combinaison ETS + dérive,log
+CPV,Cabo Verde,electricity,2025,2024,98.4,98.7588,98.4389,99.0139,98.1882,99.1513,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,electricity,2026,2024,98.4,98.999,98.7402,99.2051,98.5371,99.3161,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,electricity,2027,2024,98.4,99.1908,98.9811,99.3577,98.8164,99.4475,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,electricity,2028,2024,98.4,99.3444,99.1429,99.4988,99.0403,99.5525,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,electricity,2029,2024,98.4,99.4675,99.3036,99.593,99.2201,99.6367,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,electricity,2030,2024,98.4,99.5665,99.4329,99.6688,99.3634,99.705,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,electricity,2031,2024,98.4,99.6463,99.5371,99.7298,99.4086,99.7886,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,electricity,2032,2024,98.4,99.7107,99.6042,99.7886,99.5161,99.8272,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,electricity,2033,2024,98.4,99.7628,99.6633,99.8329,99.562,99.8717,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,electricity,2034,2024,98.4,99.8051,99.6564,99.8895,99.5938,99.9066,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2025,2024,74.7352,78.2826,69.602,85.0179,57.5898,90.5378,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2026,2024,74.7352,81.4312,71.2991,88.5604,54.4498,94.148,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2027,2024,74.7352,84.1945,70.7034,92.1616,54.2207,95.9933,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2028,2024,74.7352,86.5963,74.5353,93.447,58.9569,96.673,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2029,2024,74.7352,88.667,76.6128,94.9202,59.02,97.7012,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2030,2024,74.7352,90.4403,76.5992,96.4718,59.3485,98.395,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2031,2024,74.7352,91.9506,77.2421,97.4649,62.1027,98.7598,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2032,2024,74.7352,93.2311,74.2487,98.5029,58.309,99.2682,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2033,2024,74.7352,94.3131,75.9751,98.8633,55.0681,99.5564,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,internet,2034,2024,74.7352,95.2247,78.477,99.0914,54.5807,99.6987,Combinaison ETS + dérive,logit
+CPV,Cabo Verde,population,2026,2025,527326.0,531053.367,526011.307,536143.7574,520942.6746,541360.2922,Combinaison ETS + dérive,log
+CPV,Cabo Verde,population,2027,2025,527326.0,534737.8781,526208.3989,543405.6144,516539.6888,553577.2071,Combinaison ETS + dérive,log
+CPV,Cabo Verde,population,2028,2025,527326.0,538382.3941,526455.6365,550579.3503,512078.6469,566037.2758,Combinaison ETS + dérive,log
+CPV,Cabo Verde,population,2029,2025,527326.0,541989.6516,526483.8747,557952.098,509588.0239,576451.5033,Combinaison ETS + dérive,log
+CPV,Cabo Verde,population,2030,2025,527326.0,545562.2651,526357.0948,565468.1736,509101.3736,584634.4177,Combinaison ETS + dérive,log
+CPV,Cabo Verde,population,2031,2025,527326.0,549102.7312,525721.6662,573523.6511,509035.1205,592324.1782,Combinaison ETS + dérive,log
+CPV,Cabo Verde,population,2032,2025,527326.0,552613.433,526438.3132,580090.01,506505.9446,602918.109,Combinaison ETS + dérive,log
+CPV,Cabo Verde,population,2033,2025,527326.0,556096.644,526792.8443,587030.5204,505572.8895,611669.4228,Combinaison ETS + dérive,log
+CPV,Cabo Verde,population,2034,2025,527326.0,559554.5325,526429.1179,594764.3551,507526.1116,616916.5835,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,life_expectancy,2025,2024,62.11,62.4292,62.1002,62.7582,61.6972,63.1613,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,life_expectancy,2026,2024,62.11,62.7439,62.2627,63.2252,61.3018,64.1861,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,life_expectancy,2027,2024,62.11,63.0543,62.3024,63.8062,61.1559,64.9526,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,life_expectancy,2028,2024,62.11,63.3603,62.3805,64.3402,60.8532,65.8675,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,life_expectancy,2029,2024,62.11,63.6623,62.3056,65.0189,60.8095,66.515,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,life_expectancy,2030,2024,62.11,63.9601,62.0459,65.8743,60.8074,67.1128,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,life_expectancy,2031,2024,62.11,64.254,62.0805,66.4274,60.3683,68.1396,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,life_expectancy,2032,2024,62.11,64.544,62.2805,66.8075,60.0812,69.0067,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,life_expectancy,2033,2024,62.11,64.8302,62.5667,67.0937,59.5707,70.0898,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,life_expectancy,2034,2024,62.11,65.1128,62.8493,67.3763,59.4537,70.7719,Combinaison ETS + dérive,identity
+CIV,Côte d'Ivoire,gdp_pc,2026,2025,2490.7492,2533.0118,2345.2265,2735.8332,2291.7351,2799.6903,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,gdp_pc,2027,2025,2490.7492,2569.8348,2362.4678,2795.4035,2230.8159,2960.3746,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,gdp_pc,2028,2025,2490.7492,2601.8238,2298.4851,2945.1951,2196.3014,3082.2213,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,gdp_pc,2029,2025,2490.7492,2629.8702,2278.1776,3035.8551,2211.2298,3127.7695,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,gdp_pc,2030,2025,2490.7492,2654.714,2299.6991,3064.5342,2168.4778,3249.9786,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,gdp_pc,2031,2025,2490.7492,2676.9655,2230.486,3212.8173,2042.5106,3508.498,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,gdp_pc,2032,2025,2490.7492,2697.125,2186.9256,3326.3517,2002.1644,3633.3097,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,gdp_pc,2033,2025,2490.7492,2715.6013,2195.9094,3358.2856,1982.0884,3720.566,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,gdp_pc,2034,2025,2490.7492,2732.727,2115.4777,3530.0759,1931.9893,3865.3407,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2025,2024,64.5,62.7364,60.124,65.4623,57.9321,67.9391,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2026,2024,64.5,61.0393,57.1347,65.2107,53.9046,69.1184,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2027,2024,64.5,59.4055,54.694,64.5228,50.4208,69.9912,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2028,2024,64.5,57.8321,51.9979,64.3208,47.7219,70.0841,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2029,2024,64.5,56.3162,49.6809,63.8377,45.3571,69.9232,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2030,2024,64.5,54.8551,47.1314,63.8446,43.4739,69.2159,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2031,2024,64.5,53.4465,44.8464,63.6958,41.9426,68.1056,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2032,2024,64.5,52.0878,42.8254,63.3535,40.0877,67.6801,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2033,2024,64.5,50.7768,41.1211,62.6999,38.4317,67.0875,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,under5_mortality,2034,2024,64.5,49.5115,39.5374,62.0017,36.8248,66.5688,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,electricity,2025,2024,72.9,72.8961,68.0649,77.2407,64.6864,79.7933,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,electricity,2026,2024,72.9,73.6971,68.948,77.9522,65.6157,80.4452,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,electricity,2027,2024,72.9,74.4771,69.811,78.6426,66.5264,81.0764,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,electricity,2028,2024,72.9,75.2361,69.8714,79.92,67.4184,81.6875,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,electricity,2029,2024,72.9,75.9744,70.7075,80.5548,68.2916,82.2788,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,electricity,2030,2024,72.9,76.6925,71.5239,81.1699,69.0963,82.8841,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,electricity,2031,2024,72.9,77.3906,72.3209,81.7658,67.1314,85.1556,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,electricity,2032,2024,72.9,78.069,72.2155,82.98,67.9904,85.6443,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,electricity,2033,2024,72.9,78.7282,72.258,84.023,66.6709,87.2573,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,electricity,2034,2024,72.9,79.3685,68.5436,87.1657,64.8122,88.9315,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2025,2024,41.4322,44.2269,33.4978,55.5233,23.0017,67.7935,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2026,2024,41.4322,46.9657,33.4068,60.9879,19.4453,76.464,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2027,2024,41.4322,49.6532,30.8825,68.5221,17.9843,81.6028,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2028,2024,41.4322,52.2869,33.1767,70.7502,19.5919,83.1329,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2029,2024,41.4322,54.8637,33.7283,74.3789,18.2842,86.8475,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2030,2024,41.4322,57.3798,31.7788,79.5545,17.202,89.7164,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2031,2024,41.4322,59.8307,30.6783,83.3694,17.6053,91.2149,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2032,2024,41.4322,62.212,25.6307,88.7191,14.323,94.1905,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2033,2024,41.4322,64.519,25.7468,90.5089,11.8463,96.0947,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,internet,2034,2024,41.4322,66.7475,26.8484,91.6514,10.791,97.0853,Combinaison ETS + dérive,logit
+CIV,Côte d'Ivoire,population,2026,2025,32711547.0,33569378.4717,33250655.6659,33891156.382,32930253.1437,34220908.2348,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,population,2027,2025,32711547.0,34441587.7569,33892218.0206,34999862.4019,33269472.2957,35654997.9715,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,population,2028,2025,32711547.0,35328298.2304,34545672.2481,36128654.4634,33602263.6566,37142993.3593,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,population,2029,2025,32711547.0,36229635.7546,35193142.4429,37296655.4221,34063728.7731,38533259.6926,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,population,2030,2025,32711547.0,37145728.4735,35838104.9703,38501063.1832,34663213.7142,39806036.3129,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,population,2031,2025,32711547.0,38076706.8916,36455381.9392,39770139.019,35298278.4103,41073833.4278,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,population,2032,2025,32711547.0,39022703.9518,37174352.299,40962957.7796,35766831.4707,42574960.1263,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,population,2033,2025,32711547.0,39983855.1118,37876885.2243,42208028.9902,36351151.1532,43979588.5106,Combinaison ETS + dérive,log
+CIV,Côte d'Ivoire,population,2034,2025,32711547.0,40960298.4199,38535464.3983,43537714.4883,37151733.71,45159293.5002,Combinaison ETS + dérive,log
+GMB,Gambie,life_expectancy,2025,2024,66.057,66.2055,65.8765,66.5345,65.4735,66.9376,Combinaison ETS + dérive,identity
+GMB,Gambie,life_expectancy,2026,2024,66.057,66.5512,66.07,67.0324,65.1091,67.9934,Combinaison ETS + dérive,identity
+GMB,Gambie,life_expectancy,2027,2024,66.057,66.8937,66.1418,67.6456,64.9954,68.7921,Combinaison ETS + dérive,identity
+GMB,Gambie,life_expectancy,2028,2024,66.057,67.2331,66.2532,68.213,64.726,69.7402,Combinaison ETS + dérive,identity
+GMB,Gambie,life_expectancy,2029,2024,66.057,67.5695,66.2128,68.9261,64.7167,70.4222,Combinaison ETS + dérive,identity
+GMB,Gambie,life_expectancy,2030,2024,66.057,67.9028,65.9886,69.8171,64.7501,71.0555,Combinaison ETS + dérive,identity
+GMB,Gambie,life_expectancy,2031,2024,66.057,68.2333,66.0599,70.4068,64.3477,72.119,Combinaison ETS + dérive,identity
+GMB,Gambie,life_expectancy,2032,2024,66.057,68.561,66.2975,70.8245,64.0982,73.0237,Combinaison ETS + dérive,identity
+GMB,Gambie,life_expectancy,2033,2024,66.057,68.8859,66.6224,71.1494,63.6263,74.1455,Combinaison ETS + dérive,identity
+GMB,Gambie,life_expectancy,2034,2024,66.057,69.2081,66.9447,71.4716,63.549,74.8673,Combinaison ETS + dérive,identity
+GMB,Gambie,gdp_pc,2026,2025,786.0058,788.1459,729.7166,851.2537,713.0727,871.1228,Combinaison ETS + dérive,log
+GMB,Gambie,gdp_pc,2027,2025,786.0058,790.2621,726.4937,859.6278,686.0088,910.3588,Combinaison ETS + dérive,log
+GMB,Gambie,gdp_pc,2028,2025,786.0058,792.359,699.9803,896.9292,668.8613,938.6592,Combinaison ETS + dérive,log
+GMB,Gambie,gdp_pc,2029,2025,786.0058,794.4415,688.2008,917.083,667.9769,944.8488,Combinaison ETS + dérive,log
+GMB,Gambie,gdp_pc,2030,2025,786.0058,796.5133,689.9956,919.4747,650.6243,975.115,Combinaison ETS + dérive,log
+GMB,Gambie,gdp_pc,2031,2025,786.0058,798.5778,665.3865,958.4302,609.3106,1046.636,Combinaison ETS + dérive,log
+GMB,Gambie,gdp_pc,2032,2025,786.0058,800.6372,649.1853,987.4221,594.3393,1078.5421,Combinaison ETS + dérive,log
+GMB,Gambie,gdp_pc,2033,2025,786.0058,802.6937,649.08,992.6621,585.8775,1099.7472,Combinaison ETS + dérive,log
+GMB,Gambie,gdp_pc,2034,2025,786.0058,804.7488,622.9778,1039.5566,568.9431,1138.2873,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2025,2024,42.4,40.8989,39.1958,42.676,37.7669,44.2906,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2026,2024,42.4,39.4657,36.9411,42.1628,34.8527,44.6893,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2027,2024,42.4,38.0946,35.0733,41.3762,32.3331,44.8828,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2028,2024,42.4,36.7824,33.0718,40.9093,30.3521,44.5749,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2029,2024,42.4,35.526,31.3402,40.2708,28.6126,44.1097,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2030,2024,42.4,34.3226,29.4899,39.9472,27.2014,43.308,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2031,2024,42.4,33.1695,27.8322,39.5303,26.03,42.2671,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2032,2024,42.4,32.0641,26.3624,38.999,24.6771,41.6624,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2033,2024,42.4,31.0042,25.1084,38.2843,23.4663,40.9634,Combinaison ETS + dérive,log
+GMB,Gambie,under5_mortality,2034,2024,42.4,29.9874,23.9464,37.5522,22.3035,40.3184,Combinaison ETS + dérive,log
+GMB,Gambie,electricity,2025,2024,69.0,69.5088,64.369,74.2043,60.8246,76.9961,Combinaison ETS + dérive,logit
+GMB,Gambie,electricity,2026,2024,69.0,70.8451,65.8198,75.4076,62.3352,78.1075,Combinaison ETS + dérive,logit
+GMB,Gambie,electricity,2027,2024,69.0,72.1357,67.2299,76.5631,63.8101,79.1712,Combinaison ETS + dérive,logit
+GMB,Gambie,electricity,2028,2024,69.0,73.3806,67.7861,78.3144,65.2478,80.1881,Combinaison ETS + dérive,logit
+GMB,Gambie,electricity,2029,2024,69.0,74.58,69.1315,79.354,66.647,81.1595,Combinaison ETS + dérive,logit
+GMB,Gambie,electricity,2030,2024,69.0,75.7342,70.435,80.3485,67.9561,82.121,Combinaison ETS + dérive,logit
+GMB,Gambie,electricity,2031,2024,69.0,76.8436,71.6962,81.2991,66.4439,84.7595,Combinaison ETS + dérive,logit
+GMB,Gambie,electricity,2032,2024,69.0,77.9089,72.028,82.8479,67.7871,85.5293,Combinaison ETS + dérive,logit
+GMB,Gambie,electricity,2033,2024,69.0,78.931,72.501,84.1855,66.9404,87.3918,Combinaison ETS + dérive,logit
+GMB,Gambie,electricity,2034,2024,69.0,79.9107,69.2602,87.5352,65.571,89.2565,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2025,2024,49.4943,52.3873,41.1388,63.3987,29.3035,74.4943,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2026,2024,49.4943,55.1925,41.0991,68.4985,25.1363,81.8804,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2027,2024,49.4943,57.9085,38.3971,75.2271,23.424,86.0873,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2028,2024,49.4943,60.533,40.9987,77.197,25.4299,87.3389,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2029,2024,49.4943,63.0636,41.6867,80.3061,23.9134,90.2676,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2030,2024,49.4943,65.4974,39.6435,84.5834,22.6573,92.482,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2031,2024,49.4943,67.8318,38.5193,87.6497,23.2243,93.6303,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2032,2024,49.4943,70.0645,32.8839,91.7902,19.2025,95.8419,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2033,2024,49.4943,72.1935,33.1135,93.158,16.0981,97.2324,Combinaison ETS + dérive,logit
+GMB,Gambie,internet,2034,2024,49.4943,74.2174,34.4837,94.0274,14.7827,97.9495,Combinaison ETS + dérive,logit
+GMB,Gambie,population,2026,2025,2822093.0,2893309.5708,2865839.186,2921043.2719,2838224.0282,2949464.2387,Combinaison ETS + dérive,log
+GMB,Gambie,population,2027,2025,2822093.0,2965557.7441,2918254.8239,3013627.4123,2864633.9392,3070037.1916,Combinaison ETS + dérive,log
+GMB,Gambie,population,2028,2025,2822093.0,3038844.1586,2971524.7996,3107688.6257,2890375.3576,3194939.2996,Combinaison ETS + dérive,log
+GMB,Gambie,population,2029,2025,2822093.0,3113175.7283,3024110.9129,3204863.6423,2927061.5456,3311123.7888,Combinaison ETS + dérive,log
+GMB,Gambie,population,2030,2025,2822093.0,3188559.6442,3076314.2878,3304900.4925,2975462.5614,3416918.343,Combinaison ETS + dérive,log
+GMB,Gambie,population,2031,2025,2822093.0,3265003.3806,3125977.9269,3410211.884,3026758.5553,3522001.1378,Combinaison ETS + dérive,log
+GMB,Gambie,population,2032,2025,2822093.0,3342514.6991,3184192.9545,3508708.3834,3063630.8565,3646785.4768,Combinaison ETS + dérive,log
+GMB,Gambie,population,2033,2025,2822093.0,3421101.6536,3240824.9357,3611406.5882,3110279.961,3762984.8987,Combinaison ETS + dérive,log
+GMB,Gambie,population,2034,2025,2822093.0,3500772.5947,3293528.1942,3721057.7948,3175264.2494,3859650.0313,Combinaison ETS + dérive,log
+GHA,Ghana,life_expectancy,2025,2024,65.695,65.9825,65.6535,66.3114,65.2504,66.7145,Combinaison ETS + dérive,identity
+GHA,Ghana,life_expectancy,2026,2024,65.695,66.2625,65.7813,66.7438,64.8204,67.7047,Combinaison ETS + dérive,identity
+GHA,Ghana,life_expectancy,2027,2024,65.695,66.54,65.7882,67.2919,64.6417,68.4384,Combinaison ETS + dérive,identity
+GHA,Ghana,life_expectancy,2028,2024,65.695,66.815,65.8351,67.7949,64.3079,69.3222,Combinaison ETS + dérive,identity
+GHA,Ghana,life_expectancy,2029,2024,65.695,67.0875,65.7309,68.4442,64.2348,69.9403,Combinaison ETS + dérive,identity
+GHA,Ghana,life_expectancy,2030,2024,65.695,67.3576,65.4434,69.2719,64.2049,70.5103,Combinaison ETS + dérive,identity
+GHA,Ghana,life_expectancy,2031,2024,65.695,67.6254,65.4519,69.7988,63.7397,71.511,Combinaison ETS + dérive,identity
+GHA,Ghana,life_expectancy,2032,2024,65.695,67.8907,65.6273,70.1542,63.428,72.3535,Combinaison ETS + dérive,identity
+GHA,Ghana,life_expectancy,2033,2024,65.695,68.1539,65.8904,70.4174,62.8943,73.4134,Combinaison ETS + dérive,identity
+GHA,Ghana,life_expectancy,2034,2024,65.695,68.4147,66.1513,70.6782,62.7556,74.0739,Combinaison ETS + dérive,identity
+GHA,Ghana,gdp_pc,2026,2025,2260.5756,2323.2729,2151.0367,2509.3003,2101.9745,2567.8699,Combinaison ETS + dérive,log
+GHA,Ghana,gdp_pc,2027,2025,2260.5756,2387.0674,2194.4484,2596.5935,2072.1596,2749.8319,Combinaison ETS + dérive,log
+GHA,Ghana,gdp_pc,2028,2025,2260.5756,2451.9655,2166.0983,2775.5595,2069.8001,2904.6933,Combinaison ETS + dérive,log
+GHA,Ghana,gdp_pc,2029,2025,2260.5756,2517.9758,2181.2469,2906.6871,2117.1476,2994.6907,Combinaison ETS + dérive,log
+GHA,Ghana,gdp_pc,2030,2025,2260.5756,2585.107,2239.4006,2984.1817,2111.62,3164.7637,Combinaison ETS + dérive,log
+GHA,Ghana,gdp_pc,2031,2025,2260.5756,2653.368,2210.8243,3184.4963,2024.5058,3477.5705,Combinaison ETS + dérive,log
+GHA,Ghana,gdp_pc,2032,2025,2260.5756,2722.7677,2207.7176,3357.9766,2021.1998,3667.8531,Combinaison ETS + dérive,log
+GHA,Ghana,gdp_pc,2033,2025,2260.5756,2793.3152,2258.7509,3454.3915,2038.8109,3827.0396,Combinaison ETS + dérive,log
+GHA,Ghana,gdp_pc,2034,2025,2260.5756,2865.0199,2217.8892,3700.9689,2025.518,4052.4641,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2025,2024,35.9,34.6278,33.1859,36.1324,31.9761,37.4995,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2026,2024,35.9,33.4124,31.2751,35.6958,29.5069,37.8348,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2027,2024,35.9,32.2507,29.6928,35.0288,27.373,37.9975,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2028,2024,35.9,31.1397,27.9983,34.6336,25.6959,37.7368,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2029,2024,35.9,30.0769,26.5332,34.0939,24.2239,37.3441,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2030,2024,35.9,29.0597,24.9681,33.8219,23.0305,36.6674,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2031,2024,35.9,28.0858,23.5665,33.4717,22.0406,35.7891,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2032,2024,35.9,27.1529,22.3245,33.0256,20.8973,35.281,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2033,2024,35.9,26.2589,21.2655,32.4248,19.8747,34.6939,Combinaison ETS + dérive,log
+GHA,Ghana,under5_mortality,2034,2024,35.9,25.4019,20.2847,31.81,18.893,34.1532,Combinaison ETS + dérive,log
+GHA,Ghana,electricity,2025,2024,91.9,92.1162,90.2528,93.6484,88.8367,94.492,Combinaison ETS + dérive,logit
+GHA,Ghana,electricity,2026,2024,91.9,92.9225,91.2316,94.3077,89.9418,95.0683,Combinaison ETS + dérive,logit
+GHA,Ghana,electricity,2027,2024,91.9,93.6444,92.1114,94.8961,90.9381,95.5818,Combinaison ETS + dérive,logit
+GHA,Ghana,electricity,2028,2024,91.9,94.2905,92.6504,95.582,91.8353,96.0392,Combinaison ETS + dérive,logit
+GHA,Ghana,electricity,2029,2024,91.9,94.8684,93.3827,96.0347,92.6423,96.4468,Combinaison ETS + dérive,logit
+GHA,Ghana,electricity,2030,2024,91.9,95.3854,94.04,96.4386,93.3535,96.8173,Combinaison ETS + dérive,logit
+GHA,Ghana,electricity,2031,2024,91.9,95.8479,94.6297,96.7991,93.2313,97.4803,Combinaison ETS + dérive,logit
+GHA,Ghana,electricity,2032,2024,91.9,96.2616,94.9497,97.2426,93.8892,97.7352,Combinaison ETS + dérive,logit
+GHA,Ghana,electricity,2033,2024,91.9,96.6319,95.281,97.6058,93.9419,98.151,Combinaison ETS + dérive,logit
+GHA,Ghana,electricity,2034,2024,91.9,96.9634,94.7608,98.257,93.8607,98.5227,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2025,2024,72.1757,76.6179,67.5478,83.7624,55.2458,89.6888,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2026,2024,72.1757,80.2249,69.6796,87.7475,52.5128,93.704,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2027,2024,72.1757,83.3688,69.4289,91.7112,52.7087,95.7529,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2028,2024,72.1757,86.0765,73.6899,93.1719,57.8866,96.5283,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2029,2024,72.1757,88.3854,76.1124,94.7848,58.3478,97.6381,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2030,2024,72.1757,90.3382,76.3879,96.4315,59.0648,98.3764,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2031,2024,72.1757,91.9791,77.31,97.4745,62.1937,98.7645,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2032,2024,72.1757,93.3509,74.6128,98.5309,58.7734,99.2819,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2033,2024,72.1757,94.493,76.5912,98.9009,55.9092,99.5712,Combinaison ETS + dérive,logit
+GHA,Ghana,internet,2034,2024,72.1757,95.4411,79.2871,99.1342,55.7836,99.713,Combinaison ETS + dérive,logit
+GHA,Ghana,population,2026,2025,35064272.0,35799133.1611,35459240.0596,36142284.2942,35117555.671,36493939.0172,Combinaison ETS + dérive,log
+GHA,Ghana,population,2027,2025,35064272.0,36542830.3574,35959944.1903,37135164.7118,35299205.4479,37830269.3669,Combinaison ETS + dérive,log
+GHA,Ghana,population,2028,2025,35064272.0,37295411.2872,36469207.95,38140332.1122,35473269.476,39211150.3571,Combinaison ETS + dérive,log
+GHA,Ghana,population,2029,2025,35064272.0,38056925.2257,36968155.0065,39177761.4376,35781777.8684,40476735.4758,Combinaison ETS + dérive,log
+GHA,Ghana,population,2030,2025,35064272.0,38827423.1311,37460599.7266,40244117.7665,36232517.7422,41608170.8074,Combinaison ETS + dérive,log
+GHA,Ghana,population,2031,2025,35064272.0,39606957.6706,37920473.8855,41368446.5194,36716867.9482,42724534.6236,Combinaison ETS + dérive,log
+GHA,Ghana,population,2032,2025,35064272.0,40395583.2449,38482203.7121,42404098.214,37025164.1165,44072813.3052,Combinaison ETS + dérive,log
+GHA,Ghana,population,2033,2025,35064272.0,41193356.0116,39022650.8497,43484810.5536,37450763.7319,45309959.2747,Combinaison ETS + dérive,log
+GHA,Ghana,population,2034,2025,35064272.0,42000333.9076,39513930.1825,44643193.9371,38095064.7642,46305946.9586,Combinaison ETS + dérive,log
+GIN,Guinée,life_expectancy,2025,2024,60.904,61.1418,60.8128,61.4708,60.4097,61.8738,Combinaison ETS + dérive,identity
+GIN,Guinée,life_expectancy,2026,2024,60.904,61.4698,60.9886,61.951,60.0276,62.9119,Combinaison ETS + dérive,identity
+GIN,Guinée,life_expectancy,2027,2024,60.904,61.7949,61.043,62.5468,59.8966,63.6933,Combinaison ETS + dérive,identity
+GIN,Guinée,life_expectancy,2028,2024,60.904,62.1173,61.1374,63.0972,59.6102,64.6244,Combinaison ETS + dérive,identity
+GIN,Guinée,life_expectancy,2029,2024,60.904,62.4369,61.0802,63.7936,59.5841,65.2897,Combinaison ETS + dérive,identity
+GIN,Guinée,life_expectancy,2030,2024,60.904,62.7539,60.8397,64.6681,59.6012,65.9066,Combinaison ETS + dérive,identity
+GIN,Guinée,life_expectancy,2031,2024,60.904,63.0683,60.8948,65.2417,59.1826,66.9539,Combinaison ETS + dérive,identity
+GIN,Guinée,life_expectancy,2032,2024,60.904,63.3801,61.1166,65.6436,58.9173,67.8428,Combinaison ETS + dérive,identity
+GIN,Guinée,life_expectancy,2033,2024,60.904,63.6894,61.4259,65.9529,58.4299,68.949,Combinaison ETS + dérive,identity
+GIN,Guinée,life_expectancy,2034,2024,60.904,63.9963,61.7328,66.2598,58.3372,69.6554,Combinaison ETS + dérive,identity
+GIN,Guinée,gdp_pc,2026,2025,1098.1402,1125.9311,1042.46,1216.0858,1018.683,1244.4705,Combinaison ETS + dérive,log
+GIN,Guinée,gdp_pc,2027,2025,1098.1402,1154.0787,1060.9529,1255.3786,1001.8298,1329.4649,Combinaison ETS + dérive,log
+GIN,Guinée,gdp_pc,2028,2025,1098.1402,1182.5805,1044.707,1338.6496,998.2625,1400.9307,Combinaison ETS + dérive,log
+GIN,Guinée,gdp_pc,2029,2025,1098.1402,1211.4354,1049.4301,1398.4502,1018.591,1440.79,Combinaison ETS + dérive,log
+GIN,Guinée,gdp_pc,2030,2025,1098.1402,1240.6423,1074.7312,1432.1659,1013.4068,1518.8306,Combinaison ETS + dérive,log
+GIN,Guinée,gdp_pc,2031,2025,1098.1402,1270.2001,1058.349,1524.4578,969.156,1664.7561,Combinaison ETS + dérive,log
+GIN,Guinée,gdp_pc,2032,2025,1098.1402,1300.1078,1054.174,1603.4169,965.1127,1751.3813,Combinaison ETS + dérive,log
+GIN,Guinée,gdp_pc,2033,2025,1098.1402,1330.3644,1075.769,1645.2133,971.0187,1822.6934,Combinaison ETS + dérive,log
+GIN,Guinée,gdp_pc,2034,2025,1098.1402,1360.9689,1053.5627,1758.0693,962.1807,1925.0399,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2025,2024,92.1,89.4795,85.7535,93.3675,82.6273,96.9,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2026,2024,92.1,86.96,81.3974,92.9029,76.7955,98.4699,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2027,2024,92.1,84.5366,77.832,91.8188,71.751,99.6005,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2028,2024,92.1,82.2047,73.9119,91.428,67.8338,99.6203,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2029,2024,92.1,79.96,70.539,90.6394,64.3998,99.2799,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2030,2024,92.1,77.7984,66.8443,90.5477,61.657,98.1656,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2031,2024,92.1,75.7161,63.5326,90.2359,59.4188,96.4832,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2032,2024,92.1,73.7092,60.6021,89.6513,56.7279,95.7739,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2033,2024,92.1,71.7746,58.1259,88.6281,54.3243,94.8302,Combinaison ETS + dérive,log
+GIN,Guinée,under5_mortality,2034,2024,92.1,69.9087,55.8257,87.5445,51.9956,93.9932,Combinaison ETS + dérive,log
+GIN,Guinée,electricity,2025,2024,53.8,55.3812,49.5872,61.0327,45.8102,64.5693,Combinaison ETS + dérive,logit
+GIN,Guinée,electricity,2026,2024,53.8,57.489,51.7301,63.0516,47.9451,66.5055,Combinaison ETS + dérive,logit
+GIN,Guinée,electricity,2027,2024,53.8,59.5458,53.8418,65.0031,50.0626,68.3661,Combinaison ETS + dérive,logit
+GIN,Guinée,electricity,2028,2024,53.8,61.5463,54.9902,67.7082,52.1552,70.1491,Combinaison ETS + dérive,logit
+GIN,Guinée,electricity,2029,2024,53.8,63.4862,57.0299,69.4914,54.2165,71.8535,Combinaison ETS + dérive,logit
+GIN,Guinée,electricity,2030,2024,53.8,65.3619,59.0232,71.1986,56.1827,73.5244,Combinaison ETS + dérive,logit
+GIN,Guinée,electricity,2031,2024,53.8,67.1707,60.9653,72.8293,54.9724,77.4217,Combinaison ETS + dérive,logit
+GIN,Guinée,electricity,2032,2024,53.8,68.9105,61.8084,75.2214,56.9443,78.7898,Combinaison ETS + dérive,logit
+GIN,Guinée,electricity,2033,2024,53.8,70.5801,62.8025,77.3188,56.4586,81.6132,Combinaison ETS + dérive,logit
+GIN,Guinée,electricity,2034,2024,53.8,72.1786,59.5061,82.0796,55.4002,84.4201,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2025,2024,33.3047,35.772,26.1329,46.7177,17.3427,59.6518,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2026,2024,33.3047,38.2329,25.961,52.2147,14.4367,69.4265,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2027,2024,33.3047,40.6869,23.7096,60.2243,13.2336,75.5214,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2028,2024,33.3047,43.1324,25.5746,62.6046,14.4304,77.3308,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2029,2024,33.3047,45.5666,25.9534,66.6587,13.3521,81.9738,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2030,2024,33.3047,47.9858,24.1966,72.7249,12.4624,85.6698,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2031,2024,33.3047,50.3853,23.1795,77.3649,12.7158,87.6225,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2032,2024,33.3047,52.7598,18.9493,84.215,10.1856,91.6658,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2033,2024,33.3047,55.1034,18.965,86.5528,8.3159,94.3207,Combinaison ETS + dérive,logit
+GIN,Guinée,internet,2034,2024,33.3047,57.4099,19.7734,88.0556,7.5129,95.7207,Combinaison ETS + dérive,logit
+GIN,Guinée,population,2026,2025,15099727.0,15456824.9037,15310070.8431,15604985.6694,15162543.3669,15756817.9904,Combinaison ETS + dérive,log
+GIN,Guinée,population,2027,2025,15099727.0,15816751.2116,15564461.9007,16073129.9602,15278475.8344,16373990.5473,Combinaison ETS + dérive,log
+GIN,Guinée,population,2028,2025,15099727.0,16179495.6418,15821072.103,16546039.2012,15389014.0657,17010581.5814,Combinaison ETS + dérive,log
+GIN,Guinée,population,2029,2025,15099727.0,16545051.1013,16071713.8885,17032328.8384,15555942.5734,17597051.0726,Combinaison ETS + dérive,log
+GIN,Guinée,population,2030,2025,15099727.0,16913413.6927,16318018.7934,17530532.7418,15783060.3291,18124720.8573,Combinaison ETS + dérive,log
+GIN,Guinée,population,2031,2025,15099727.0,17284582.6487,16548596.5977,18053301.1109,16023339.7357,18645101.5999,Combinaison ETS + dérive,log
+GIN,Guinée,population,2032,2025,15099727.0,17658560.2667,16822143.8796,18536564.2409,16185212.3281,19266027.802,Combinaison ETS + dérive,log
+GIN,Guinée,population,2033,2025,15099727.0,18035351.8397,17084969.6634,19038600.7344,16396763.1183,19837690.7463,Combinaison ETS + dérive,log
+GIN,Guinée,population,2034,2025,15099727.0,18414965.587,17324806.6579,19573722.4817,16702707.8454,20302753.3446,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,life_expectancy,2025,2024,64.254,64.7081,64.3791,65.0371,63.9761,65.4401,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,life_expectancy,2026,2024,64.254,65.1582,64.677,65.6394,63.7161,66.6004,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,life_expectancy,2027,2024,64.254,65.6044,64.8525,66.3563,63.7061,67.5028,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,life_expectancy,2028,2024,64.254,66.0468,65.0669,67.0267,63.5397,68.554,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,life_expectancy,2029,2024,64.254,66.4855,65.1288,67.8422,63.6327,69.3383,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,life_expectancy,2030,2024,64.254,66.9205,65.0063,68.8347,63.7678,70.0732,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,life_expectancy,2031,2024,64.254,67.3519,65.1784,69.5254,63.4663,71.2375,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,life_expectancy,2032,2024,64.254,67.7798,65.5163,70.0433,63.317,72.2425,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,life_expectancy,2033,2024,64.254,68.2042,65.9407,70.4677,62.9446,73.4638,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,life_expectancy,2034,2024,64.254,68.6253,66.3618,70.8887,62.9661,74.2844,Combinaison ETS + dérive,identity
+GNB,Guinée-Bissau,gdp_pc,2026,2025,813.8299,813.0961,752.817,878.2017,735.6463,898.6998,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,gdp_pc,2027,2025,813.8299,827.5168,760.7422,900.1526,718.3488,953.2752,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,gdp_pc,2028,2025,813.8299,841.9833,743.819,953.1027,710.7511,997.4461,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,gdp_pc,2029,2025,813.8299,856.4933,741.9544,988.7141,720.151,1018.6486,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,gdp_pc,2030,2025,813.8299,871.0447,754.5598,1005.5118,711.5045,1066.3584,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,gdp_pc,2031,2025,813.8299,885.6353,737.924,1062.9141,675.7351,1160.7358,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,gdp_pc,2032,2025,813.8299,900.2631,729.9656,1110.2903,668.2949,1212.7487,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,gdp_pc,2033,2025,813.8299,914.9263,739.8344,1131.4561,667.7949,1253.5138,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,gdp_pc,2034,2025,813.8299,929.6229,719.6461,1200.8661,657.2268,1314.917,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2025,2024,67.3,64.9961,62.2896,67.8202,60.0188,70.3862,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2026,2024,67.3,62.7926,58.7759,67.0838,55.4529,71.1037,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2027,2024,67.3,60.6842,55.8713,65.9117,51.5061,71.4978,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2028,2024,67.3,58.666,52.7477,65.2483,48.41,71.0947,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2029,2024,67.3,56.7332,50.0488,64.3104,45.6929,70.441,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2030,2024,67.3,54.8815,47.1541,63.8752,43.4948,69.2491,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2031,2024,67.3,53.1067,44.5613,63.2908,41.6759,67.6726,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2032,2024,67.3,51.4049,42.2639,62.5229,39.5621,66.7928,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2033,2024,67.3,49.7725,40.3077,61.4597,37.6715,65.7606,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,under5_mortality,2034,2024,67.3,48.206,38.495,60.3669,35.8539,64.8136,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,electricity,2025,2024,43.7,46.2925,40.5844,52.0994,36.99,55.8604,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,electricity,2026,2024,43.7,49.6621,43.8779,55.4552,40.1891,59.1593,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,electricity,2027,2024,43.7,52.9868,47.1784,58.7155,43.4269,62.3326,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,electricity,2028,2024,43.7,56.2401,49.5213,62.7376,46.676,65.3619,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,electricity,2029,2024,43.7,59.3984,52.7572,65.7128,49.9097,68.2337,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,electricity,2030,2024,43.7,62.4416,55.9288,68.5334,53.0444,70.9867,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,electricity,2031,2024,43.7,65.3534,59.0141,71.1908,52.9527,75.9688,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,electricity,2032,2024,43.7,68.1215,60.9413,74.5333,56.0452,78.1721,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,electricity,2033,2024,43.7,70.7373,62.9794,77.4514,56.6448,81.7267,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,electricity,2034,2024,43.7,73.1955,60.7342,82.8207,56.6621,85.082,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2025,2024,29.7774,32.1906,23.1685,42.7702,15.1706,55.7551,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2026,2024,29.7774,34.5704,23.0356,48.2593,12.5891,65.9672,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2027,2024,29.7774,36.9457,20.9773,56.3947,11.5262,72.4918,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2028,2024,29.7774,39.3169,22.6925,58.8491,12.5917,74.4507,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2029,2024,29.7774,41.6831,23.0341,63.0601,11.6277,79.5203,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2030,2024,29.7774,44.0427,21.4039,69.4637,10.8305,83.6075,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2031,2024,29.7774,46.3926,20.4539,74.442,11.0437,85.7807,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2032,2024,29.7774,48.7291,16.5943,81.95,8.8014,90.3473,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2033,2024,29.7774,51.0473,16.5863,84.5409,7.1549,93.3821,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,internet,2034,2024,29.7774,53.3422,17.2899,86.2119,6.4455,94.9929,Combinaison ETS + dérive,logit
+GNB,Guinée-Bissau,population,2026,2025,2249515.0,2300858.9319,2279013.5404,2322913.7215,2257053.0204,2345515.0483,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,population,2027,2025,2249515.0,2352875.665,2315345.4938,2391014.1746,2272802.645,2435769.7343,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,population,2028,2025,2249515.0,2405568.2978,2352277.8664,2460066.0143,2288039.4538,2529134.2008,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,population,2029,2025,2249515.0,2458940.0412,2388592.2484,2531359.6868,2311937.8621,2615289.2018,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,population,2030,2025,2249515.0,2512994.2175,2424530.4711,2604685.737,2345046.3675,2692970.1795,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,population,2031,2025,2249515.0,2567734.2639,2458398.873,2681932.2619,2380368.6382,2769847.9741,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,population,2032,2025,2249515.0,2623163.735,2498914.8097,2753590.46,2404299.183,2861951.6361,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,population,2033,2025,2249515.0,2679286.3052,2538099.9301,2828326.4264,2435861.7045,2947037.2198,Combinaison ETS + dérive,log
+GNB,Guinée-Bissau,population,2034,2025,2249515.0,2736105.7721,2574129.3555,2908274.5124,2481697.5698,3016594.3212,Combinaison ETS + dérive,log
+LBR,Libéria,life_expectancy,2025,2024,62.324,62.777,62.448,63.1059,62.0449,63.509,Combinaison ETS + dérive,identity
+LBR,Libéria,life_expectancy,2026,2024,62.324,63.2311,62.7498,63.7123,61.7889,64.6732,Combinaison ETS + dérive,identity
+LBR,Libéria,life_expectancy,2027,2024,62.324,63.6796,62.9277,64.4315,61.7813,65.578,Combinaison ETS + dérive,identity
+LBR,Libéria,life_expectancy,2028,2024,62.324,64.123,63.1431,65.1029,61.6159,66.6302,Combinaison ETS + dérive,identity
+LBR,Libéria,life_expectancy,2029,2024,62.324,64.5615,63.2049,65.9182,61.7088,67.4143,Combinaison ETS + dérive,identity
+LBR,Libéria,life_expectancy,2030,2024,62.324,64.9955,63.0812,66.9097,61.8428,68.1482,Combinaison ETS + dérive,identity
+LBR,Libéria,life_expectancy,2031,2024,62.324,65.4251,63.2517,67.5986,61.5395,69.3108,Combinaison ETS + dérive,identity
+LBR,Libéria,life_expectancy,2032,2024,62.324,65.8507,63.5872,68.1142,61.388,70.3135,Combinaison ETS + dérive,identity
+LBR,Libéria,life_expectancy,2033,2024,62.324,66.2726,64.0091,68.5361,61.013,71.5321,Combinaison ETS + dérive,identity
+LBR,Libéria,life_expectancy,2034,2024,62.324,66.6908,64.4273,68.9543,61.0317,72.3499,Combinaison ETS + dérive,identity
+LBR,Libéria,gdp_pc,2026,2025,684.0384,695.8448,644.2582,751.5619,629.5636,769.1041,Combinaison ETS + dérive,log
+LBR,Libéria,gdp_pc,2027,2025,684.0384,697.3805,641.107,758.5935,605.3804,803.362,Combinaison ETS + dérive,log
+LBR,Libéria,gdp_pc,2028,2025,684.0384,698.8256,617.3516,791.0519,589.906,827.8558,Combinaison ETS + dérive,log
+LBR,Libéria,gdp_pc,2029,2025,684.0384,700.1829,606.5474,808.2733,588.7231,832.7448,Combinaison ETS + dérive,log
+LBR,Libéria,gdp_pc,2030,2025,684.0384,701.4554,607.6497,809.7422,572.9771,858.7422,Combinaison ETS + dérive,log
+LBR,Libéria,gdp_pc,2031,2025,684.0384,702.6458,585.4546,843.2954,536.1151,920.9052,Combinaison ETS + dérive,log
+LBR,Libéria,gdp_pc,2032,2025,684.0384,703.7569,570.6313,867.9401,522.4219,948.0343,Combinaison ETS + dérive,log
+LBR,Libéria,gdp_pc,2033,2025,684.0384,704.7914,569.9136,871.59,514.4197,965.6142,Combinaison ETS + dérive,log
+LBR,Libéria,gdp_pc,2034,2025,684.0384,705.7519,546.3416,911.6746,498.954,998.2598,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2025,2024,86.4,84.5834,81.0612,88.2585,78.1061,91.5978,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2026,2024,86.4,82.7788,77.4836,88.4359,73.103,93.7353,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2027,2024,86.4,81.0206,74.5948,87.9998,68.7668,95.4579,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2028,2024,86.4,79.3071,71.3066,88.2053,65.4427,96.1088,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2029,2024,86.4,77.6371,68.4897,88.0062,62.5289,96.3957,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2030,2024,86.4,76.0091,65.3069,88.4652,60.2389,95.9079,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2031,2024,86.4,74.4219,62.4467,88.6936,58.4032,94.8341,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2032,2024,86.4,72.8741,59.9154,88.6356,56.0852,94.6888,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2033,2024,86.4,71.3647,57.7939,88.122,54.0141,94.2886,Combinaison ETS + dérive,log
+LBR,Libéria,under5_mortality,2034,2024,86.4,69.8923,55.8125,87.5239,51.9833,93.9711,Combinaison ETS + dérive,log
+LBR,Libéria,electricity,2025,2024,34.9,39.0947,33.7169,44.751,30.4194,48.5189,Combinaison ETS + dérive,logit
+LBR,Libéria,electricity,2026,2024,34.9,42.1686,36.6223,47.9198,33.1828,51.7047,Combinaison ETS + dérive,logit
+LBR,Libéria,electricity,2027,2024,34.9,45.2194,39.5462,51.0196,35.9881,54.7918,Combinaison ETS + dérive,logit
+LBR,Libéria,electricity,2028,2024,34.9,48.2276,41.557,54.962,38.8173,57.7653,Combinaison ETS + dérive,logit
+LBR,Libéria,electricity,2029,2024,34.9,51.1759,44.4476,57.8619,41.6532,60.614,Combinaison ETS + dérive,logit
+LBR,Libéria,electricity,2030,2024,34.9,54.0494,47.3094,60.6445,44.4214,63.3842,Combinaison ETS + dérive,logit
+LBR,Libéria,electricity,2031,2024,34.9,56.8356,50.1271,63.3023,43.9986,68.8155,Combinaison ETS + dérive,logit
+LBR,Libéria,electricity,2032,2024,34.9,59.5243,51.7784,66.8232,46.7376,71.1369,Combinaison ETS + dérive,logit
+LBR,Libéria,electricity,2033,2024,34.9,62.1077,53.5639,69.961,46.9747,75.2018,Combinaison ETS + dérive,logit
+LBR,Libéria,electricity,2034,2024,34.9,64.58,50.8053,76.2971,46.6087,79.2015,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2025,2024,32.2336,36.2811,26.5617,47.268,17.6617,60.1824,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2026,2024,32.2336,40.2908,27.6541,54.3628,15.5359,71.2273,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2027,2024,32.2336,44.3954,26.5637,63.7982,15.0758,78.2179,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2028,2024,32.2336,48.5393,29.9393,67.5529,17.3362,80.9242,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2029,2024,32.2336,52.6654,31.7805,72.6574,16.9995,85.8038,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2030,2024,32.2336,56.7188,31.1969,79.1123,16.8212,89.4648,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2031,2024,32.2336,60.6494,31.41,83.8379,18.1066,91.4849,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2032,2024,32.2336,64.414,27.4794,89.6339,15.5264,94.6882,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2033,2024,32.2336,67.9779,28.8151,91.7578,13.5606,96.6359,Combinaison ETS + dérive,logit
+LBR,Libéria,internet,2034,2024,32.2336,71.3155,31.2522,93.1494,13.0302,97.6335,Combinaison ETS + dérive,logit
+LBR,Libéria,population,2026,2025,5731206.0,5927505.1322,5871226.7275,5984322.9913,5814651.7273,6042548.8474,Combinaison ETS + dérive,log
+LBR,Libéria,population,2027,2025,5731206.0,6072377.1182,5975518.0465,6170806.2093,5865722.0953,6286312.796,Combinaison ETS + dérive,log
+LBR,Libéria,population,2028,2025,5731206.0,6219443.6136,6081664.5975,6360343.9884,5915580.2733,6538915.3853,Combinaison ETS + dérive,log
+LBR,Libéria,population,2029,2025,5731206.0,6368721.4304,6186518.7384,6556290.2779,5987981.7977,6773669.9991,Combinaison ETS + dérive,log
+LBR,Libéria,population,2030,2025,5731206.0,6520227.7607,6290699.268,6758131.0503,6084469.4026,6987194.3202,Combinaison ETS + dérive,log
+LBR,Libéria,population,2031,2025,5731206.0,6673980.1867,6389798.8199,6970800.3003,6186984.9041,7199308.2613,Combinaison ETS + dérive,log
+LBR,Libéria,population,2032,2025,5731206.0,6829996.6916,6506486.6732,7169592.0011,6260133.6114,7451734.6919,Combinaison ETS + dérive,log
+LBR,Libéria,population,2033,2025,5731206.0,6988295.6698,6620043.8216,7377032.1895,6353379.1698,7686661.706,Combinaison ETS + dérive,log
+LBR,Libéria,population,2034,2025,5731206.0,7148895.9363,6725684.0274,7598738.3439,6484178.2993,7881756.2919,Combinaison ETS + dérive,log
+MLI,Mali,life_expectancy,2025,2024,60.675,61.0406,60.7117,61.3696,60.3086,61.7727,Combinaison ETS + dérive,identity
+MLI,Mali,life_expectancy,2026,2024,60.675,61.4031,60.9219,61.8843,59.961,62.8453,Combinaison ETS + dérive,identity
+MLI,Mali,life_expectancy,2027,2024,60.675,61.7625,61.0106,62.5144,59.8642,63.6609,Combinaison ETS + dérive,identity
+MLI,Mali,life_expectancy,2028,2024,60.675,62.1189,61.139,63.0988,59.6118,64.626,Combinaison ETS + dérive,identity
+MLI,Mali,life_expectancy,2029,2024,60.675,62.4723,61.1156,63.829,59.6195,65.3251,Combinaison ETS + dérive,identity
+MLI,Mali,life_expectancy,2030,2024,60.675,62.8228,60.9085,64.737,59.6701,65.9755,Combinaison ETS + dérive,identity
+MLI,Mali,life_expectancy,2031,2024,60.675,63.1704,60.9969,65.3439,59.2848,67.056,Combinaison ETS + dérive,identity
+MLI,Mali,life_expectancy,2032,2024,60.675,63.5152,61.2517,65.7787,59.0525,67.978,Combinaison ETS + dérive,identity
+MLI,Mali,life_expectancy,2033,2024,60.675,63.8573,61.5938,66.1208,58.5978,69.1169,Combinaison ETS + dérive,identity
+MLI,Mali,life_expectancy,2034,2024,60.675,64.1967,61.9332,66.4602,58.5376,69.8558,Combinaison ETS + dérive,identity
+MLI,Mali,gdp_pc,2026,2025,933.7975,928.0054,859.2075,1002.3119,839.6102,1025.7069,Combinaison ETS + dérive,log
+MLI,Mali,gdp_pc,2027,2025,933.7975,936.2275,860.6807,1018.4053,812.718,1078.5067,Combinaison ETS + dérive,log
+MLI,Mali,gdp_pc,2028,2025,933.7975,944.4253,834.3176,1069.0642,797.2264,1118.8028,Combinaison ETS + dérive,log
+MLI,Mali,gdp_pc,2029,2025,933.7975,952.6014,825.21,1099.6588,800.9599,1132.9523,Combinaison ETS + dérive,log
+MLI,Mali,gdp_pc,2030,2025,933.7975,960.7583,832.2761,1109.0749,784.7862,1176.1884,Combinaison ETS + dérive,log
+MLI,Mali,gdp_pc,2031,2025,933.7975,968.8984,807.3,1162.8441,739.2644,1269.8625,Combinaison ETS + dérive,log
+MLI,Mali,gdp_pc,2032,2025,933.7975,977.0241,792.2061,1204.9592,725.277,1316.1537,Combinaison ETS + dérive,log
+MLI,Mali,gdp_pc,2033,2025,933.7975,985.1377,796.6092,1218.284,719.0415,1349.7084,Combinaison ETS + dérive,log
+MLI,Mali,gdp_pc,2034,2025,933.7975,993.2415,768.895,1283.0472,702.204,1404.9031,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2025,2024,73.0,70.2704,67.3443,73.3237,64.8892,76.0979,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2026,2024,73.0,67.6714,63.3426,72.296,59.7614,76.6283,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2027,2024,73.0,65.1953,60.0247,70.8114,55.335,76.8127,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2028,2024,73.0,62.8352,56.4964,69.8853,51.8504,76.1472,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2029,2024,73.0,60.5845,53.4463,68.6761,48.7948,75.2229,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2030,2024,73.0,58.4371,50.209,68.0135,46.3127,73.7356,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2031,2024,73.0,56.3872,47.3139,67.2004,44.2503,71.8529,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2032,2024,73.0,54.4295,44.7507,66.2017,41.8899,70.7228,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2033,2024,73.0,52.5589,42.5643,64.9005,39.7805,69.4421,Combinaison ETS + dérive,log
+MLI,Mali,under5_mortality,2034,2024,73.0,50.7708,40.5431,63.5787,37.7615,68.262,Combinaison ETS + dérive,log
+MLI,Mali,electricity,2025,2024,49.5,54.3179,48.5141,60.0068,44.7463,63.5809,Combinaison ETS + dérive,logit
+MLI,Mali,electricity,2026,2024,49.5,56.3013,50.5199,61.9163,46.7378,65.4181,Combinaison ETS + dérive,logit
+MLI,Mali,electricity,2027,2024,49.5,58.2387,52.4974,63.765,48.7129,67.1869,Combinaison ETS + dérive,logit
+MLI,Mali,electricity,2028,2024,49.5,60.1262,53.5108,66.3914,50.6663,68.886,Combinaison ETS + dérive,logit
+MLI,Mali,electricity,2029,2024,49.5,61.9605,55.4239,68.0905,52.5927,70.515,Combinaison ETS + dérive,logit
+MLI,Mali,electricity,2030,2024,49.5,63.739,57.2974,69.7224,54.4296,72.1208,Combinaison ETS + dérive,logit
+MLI,Mali,electricity,2031,2024,49.5,65.4596,59.1276,71.287,53.0696,76.0544,Combinaison ETS + dérive,logit
+MLI,Mali,electricity,2032,2024,49.5,67.1207,59.8479,73.656,54.9162,77.382,Combinaison ETS + dérive,logit
+MLI,Mali,electricity,2033,2024,49.5,68.7213,60.7257,75.7394,54.2854,80.2565,Combinaison ETS + dérive,logit
+MLI,Mali,electricity,2034,2024,49.5,70.2608,57.2324,80.6615,53.0777,83.1492,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2025,2024,36.8015,39.6474,29.4428,50.8403,19.8382,63.5544,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2026,2024,36.8015,42.4869,29.5017,56.5989,16.7614,73.0467,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2027,2024,36.8015,45.3429,27.3175,64.6781,15.5728,78.8634,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2028,2024,36.8015,48.1976,29.6531,67.2523,17.141,80.7121,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2029,2024,36.8015,51.0337,30.3807,71.3398,16.0971,84.9889,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2030,2024,36.8015,53.8347,28.7486,77.1184,15.251,88.3132,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2031,2024,36.8015,56.5852,27.9152,81.4356,15.7521,90.0848,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2032,2024,36.8015,59.2711,23.3505,87.4242,12.8746,93.4775,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2033,2024,36.8015,61.8801,23.6372,89.4881,10.7114,95.6457,Combinaison ETS + dérive,logit
+MLI,Mali,internet,2034,2024,36.8015,64.4016,24.8566,90.8208,9.8304,96.7763,Combinaison ETS + dérive,logit
+MLI,Mali,population,2026,2025,25198821.0,25930850.3421,25684651.1643,26179409.4521,25437154.4804,26434128.0776,Combinaison ETS + dérive,log
+MLI,Mali,population,2027,2025,25198821.0,26676563.4047,26251051.7614,27108972.3015,25768707.105,27616404.3538,Combinaison ETS + dérive,log
+MLI,Mali,population,2028,2025,25198821.0,27436079.5412,26828289.4755,28057638.9813,26095635.0751,28845378.1033,Combinaison ETS + dérive,log
+MLI,Mali,population,2029,2025,25198821.0,28209519.858,27402473.9672,29040334.5176,26523077.3991,30003193.0173,Combinaison ETS + dérive,log
+MLI,Mali,population,2030,2025,25198821.0,28997007.0885,27976239.1685,30055019.7268,27059085.7976,31073718.6902,Combinaison ETS + dérive,log
+MLI,Mali,population,2031,2025,25198821.0,29798665.6852,28529823.8087,31123938.3241,27624279.605,32144203.9147,Combinaison ETS + dérive,log
+MLI,Mali,population,2032,2025,25198821.0,30614621.9119,29164527.9594,32136816.2074,28060280.595,33401486.1909,Combinaison ETS + dérive,log
+MLI,Mali,population,2033,2025,25198821.0,31445003.9338,29787993.2174,33194188.8525,28588091.0635,34587418.5932,Combinaison ETS + dérive,log
+MLI,Mali,population,2034,2025,25198821.0,32289941.9073,30378389.6796,34321778.0591,29287563.0678,35600105.955,Combinaison ETS + dérive,log
+MRT,Mauritanie,life_expectancy,2025,2024,68.713,68.9744,68.6455,69.3034,68.2424,69.7065,Combinaison ETS + dérive,identity
+MRT,Mauritanie,life_expectancy,2026,2024,68.713,69.2338,68.7525,69.715,67.7916,70.6759,Combinaison ETS + dérive,identity
+MRT,Mauritanie,life_expectancy,2027,2024,68.713,69.491,68.7391,70.2429,67.5926,71.3894,Combinaison ETS + dérive,identity
+MRT,Mauritanie,life_expectancy,2028,2024,68.713,69.7463,68.7664,70.7262,67.2391,72.2534,Combinaison ETS + dérive,identity
+MRT,Mauritanie,life_expectancy,2029,2024,68.713,69.9995,68.6428,71.3562,67.1467,72.8523,Combinaison ETS + dérive,identity
+MRT,Mauritanie,life_expectancy,2030,2024,68.713,70.2508,68.3366,72.1651,67.0982,73.4035,Combinaison ETS + dérive,identity
+MRT,Mauritanie,life_expectancy,2031,2024,68.713,70.5003,68.3268,72.6737,66.6146,74.3859,Combinaison ETS + dérive,identity
+MRT,Mauritanie,life_expectancy,2032,2024,68.713,70.7478,68.4843,73.0113,66.2851,75.2106,Combinaison ETS + dérive,identity
+MRT,Mauritanie,life_expectancy,2033,2024,68.713,70.9936,68.7301,73.2571,65.734,76.2531,Combinaison ETS + dérive,identity
+MRT,Mauritanie,life_expectancy,2034,2024,68.713,71.2375,68.974,73.501,65.5784,76.8966,Combinaison ETS + dérive,identity
+MRT,Mauritanie,gdp_pc,2026,2025,1712.7799,1717.0071,1589.7165,1854.4901,1553.4573,1897.7757,Combinaison ETS + dérive,log
+MRT,Mauritanie,gdp_pc,2027,2025,1712.7799,1721.2455,1582.3535,1872.3288,1494.1746,1982.8245,Combinaison ETS + dérive,log
+MRT,Mauritanie,gdp_pc,2028,2025,1712.7799,1725.4941,1524.324,1953.2133,1456.5572,2044.0872,Combinaison ETS + dérive,log
+MRT,Mauritanie,gdp_pc,2029,2025,1712.7799,1729.7531,1498.4332,1996.7829,1454.3994,2057.238,Combinaison ETS + dérive,log
+MRT,Mauritanie,gdp_pc,2030,2025,1712.7799,1734.0224,1502.1316,2001.7113,1416.4196,2122.841,Combinaison ETS + dérive,log
+MRT,Mauritanie,gdp_pc,2031,2025,1712.7799,1738.3022,1448.3783,2086.2605,1326.3154,2278.2623,Combinaison ETS + dérive,log
+MRT,Mauritanie,gdp_pc,2032,2025,1712.7799,1742.5924,1412.9563,2149.131,1293.5835,2347.4543,Combinaison ETS + dérive,log
+MRT,Mauritanie,gdp_pc,2033,2025,1712.7799,1746.8931,1412.5855,2160.3193,1275.0386,2393.3672,Combinaison ETS + dérive,log
+MRT,Mauritanie,gdp_pc,2034,2025,1712.7799,1751.2045,1355.6546,2262.1669,1238.0703,2477.0136,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2025,2024,36.9,35.7169,34.2296,37.2688,32.9817,38.6788,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2026,2024,36.9,34.5825,32.3703,36.9459,30.5402,39.1598,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2027,2024,36.9,33.4945,30.838,36.3798,28.4287,39.463,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2028,2024,36.9,32.4504,29.1768,36.0914,26.7775,39.3253,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2029,2024,36.9,31.4482,27.7429,35.6484,25.3284,39.0467,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2030,2024,36.9,30.4858,26.1933,35.4817,24.1607,38.4668,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2031,2024,36.9,29.5612,24.8045,35.2301,23.1984,37.6692,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2032,2024,36.9,28.6726,23.574,34.874,22.0669,37.2557,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2033,2024,36.9,27.8183,22.5283,34.3504,21.055,36.7542,Combinaison ETS + dérive,log
+MRT,Mauritanie,under5_mortality,2034,2024,36.9,26.9966,21.5582,33.807,20.0791,36.2973,Combinaison ETS + dérive,log
+MRT,Mauritanie,electricity,2025,2024,52.2,53.2361,47.4279,58.9578,43.6729,62.5672,Combinaison ETS + dérive,logit
+MRT,Mauritanie,electricity,2026,2024,52.2,54.5921,48.7903,60.2717,45.0198,63.8365,Combinaison ETS + dérive,logit
+MRT,Mauritanie,electricity,2027,2024,52.2,55.9283,50.1414,61.5586,46.361,65.0747,Combinaison ETS + dérive,logit
+MRT,Mauritanie,electricity,2028,2024,52.2,57.2435,50.5433,63.6881,47.6947,66.2815,Combinaison ETS + dérive,logit
+MRT,Mauritanie,electricity,2029,2024,52.2,58.5363,51.8684,64.9056,49.0191,67.4564,Combinaison ETS + dérive,logit
+MRT,Mauritanie,electricity,2030,2024,52.2,59.8057,53.1786,66.0929,50.2743,68.6495,Combinaison ETS + dérive,logit
+MRT,Mauritanie,electricity,2031,2024,52.2,61.0508,54.4727,67.2499,48.3277,72.4283,Combinaison ETS + dérive,logit
+MRT,Mauritanie,electricity,2032,2024,52.2,62.2706,54.6498,69.3294,49.6171,73.4468,Combinaison ETS + dérive,logit
+MRT,Mauritanie,electricity,2033,2024,52.2,63.4644,55.0049,71.1671,48.4233,76.2688,Combinaison ETS + dérive,logit
+MRT,Mauritanie,electricity,2034,2024,52.2,64.6318,50.8619,76.338,46.6651,79.2388,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2025,2024,45.7794,49.789,38.6456,60.9534,27.1961,72.4684,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2026,2024,45.7794,53.7548,39.7032,67.2342,24.061,81.0042,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2027,2024,45.7794,57.6295,38.127,75.0134,23.2195,85.9498,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2028,2024,45.7794,61.3712,41.8532,77.811,26.1035,87.7233,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2029,2024,45.7794,64.9445,43.6841,81.5656,25.4306,90.9618,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2030,2024,45.7794,68.322,42.7341,86.1753,24.9715,93.3227,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2031,2024,45.7794,71.4843,42.6879,89.4035,26.4498,94.5872,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2032,2024,45.7794,74.4195,37.8499,93.2874,22.8044,96.6273,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2033,2024,45.7794,77.1226,39.1291,94.6464,19.9442,97.8548,Combinaison ETS + dérive,logit
+MRT,Mauritanie,internet,2034,2024,45.7794,79.5946,41.6304,95.5223,19.0325,98.4786,Combinaison ETS + dérive,logit
+MRT,Mauritanie,population,2026,2025,5315065.0,5465594.8086,5413701.9887,5517985.0451,5361535.6859,5571673.5582,Combinaison ETS + dérive,log
+MRT,Mauritanie,population,2027,2025,5315065.0,5618857.2514,5529232.1694,5709935.0948,5427636.408,5816814.9887,Combinaison ETS + dérive,log
+MRT,Mauritanie,population,2028,2025,5315065.0,5774875.9011,5646945.3708,5905704.6744,5492732.8043,6071511.7339,Combinaison ETS + dérive,log
+MRT,Mauritanie,population,2029,2025,5315065.0,5933674.537,5763918.0974,6108430.5702,5578943.2006,6310961.0986,Combinaison ETS + dérive,log
+MRT,Mauritanie,population,2030,2025,5315065.0,6095277.2885,5880708.1263,6317675.4273,5687919.1224,6531809.6873,Combinaison ETS + dérive,log
+MRT,Mauritanie,population,2031,2025,5315065.0,6259708.6531,5993167.1725,6538104.3603,5802942.4507,6752428.2301,Combinaison ETS + dérive,log
+MRT,Mauritanie,population,2032,2025,5315065.0,6426993.5136,6122572.1671,6746551.0405,5890755.1396,7012045.9339,Combinaison ETS + dérive,log
+MRT,Mauritanie,population,2033,2025,5315065.0,6597157.1556,6249516.5534,6964135.8918,5997777.2597,7256435.2845,Combinaison ETS + dérive,log
+MRT,Mauritanie,population,2034,2025,5315065.0,6770225.2844,6369430.5335,7196239.9402,6140717.1487,7464266.6796,Combinaison ETS + dérive,log
+NER,Niger,life_expectancy,2025,2024,61.433,61.907,61.578,62.236,61.175,62.6391,Combinaison ETS + dérive,identity
+NER,Niger,life_expectancy,2026,2024,61.433,62.3763,61.8951,62.8575,60.9342,63.8185,Combinaison ETS + dérive,identity
+NER,Niger,life_expectancy,2027,2024,61.433,62.841,62.0891,63.5929,60.9426,64.7394,Combinaison ETS + dérive,identity
+NER,Niger,life_expectancy,2028,2024,61.433,63.3012,62.3213,64.2811,60.7941,65.8084,Combinaison ETS + dérive,identity
+NER,Niger,life_expectancy,2029,2024,61.433,63.7571,62.4004,65.1137,60.9043,66.6098,Combinaison ETS + dérive,identity
+NER,Niger,life_expectancy,2030,2024,61.433,64.2086,62.2944,66.1229,61.0559,67.3613,Combinaison ETS + dérive,identity
+NER,Niger,life_expectancy,2031,2024,61.433,64.6561,62.4826,66.8295,60.7704,68.5417,Combinaison ETS + dérive,identity
+NER,Niger,life_expectancy,2032,2024,61.433,65.0995,62.836,67.363,60.6367,69.5622,Combinaison ETS + dérive,identity
+NER,Niger,life_expectancy,2033,2024,61.433,65.5389,63.2754,67.8024,60.2793,70.7985,Combinaison ETS + dérive,identity
+NER,Niger,life_expectancy,2034,2024,61.433,65.9745,63.711,68.238,60.3154,71.6336,Combinaison ETS + dérive,identity
+NER,Niger,gdp_pc,2026,2025,610.3755,617.4113,571.6394,666.8482,558.6011,682.4131,Combinaison ETS + dérive,log
+NER,Niger,gdp_pc,2027,2025,610.3755,630.5564,579.6751,685.9039,547.3719,726.3826,Combinaison ETS + dérive,log
+NER,Niger,gdp_pc,2028,2025,610.3755,643.5633,568.5322,728.4965,543.257,762.39,Combinaison ETS + dérive,log
+NER,Niger,gdp_pc,2029,2025,610.3755,656.428,568.6439,757.7638,551.9334,780.706,Combinaison ETS + dérive,log
+NER,Niger,gdp_pc,2030,2025,610.3755,669.1474,579.6623,772.4467,546.5866,819.1898,Combinaison ETS + dérive,log
+NER,Niger,gdp_pc,2031,2025,610.3755,681.7186,568.0177,818.1791,520.1477,893.4774,Combinaison ETS + dérive,log
+NER,Niger,gdp_pc,2032,2025,610.3755,694.1392,562.833,856.0787,515.2823,935.0782,Combinaison ETS + dérive,log
+NER,Niger,gdp_pc,2033,2025,610.3755,706.4076,571.2205,873.5886,515.5994,967.8284,Combinaison ETS + dérive,log
+NER,Niger,gdp_pc,2034,2025,610.3755,718.5222,556.2274,928.171,507.9824,1016.323,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2025,2024,110.7,107.5994,103.1188,112.2746,99.3596,116.5225,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2026,2024,110.7,104.6112,97.9194,111.7603,92.3835,118.4574,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2027,2024,110.7,101.7305,93.6622,110.4937,86.3444,119.8582,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2028,2024,110.7,98.9523,88.9699,110.0546,81.6535,119.9159,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2029,2024,110.7,96.2721,84.9291,109.1301,77.5376,119.5333,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2030,2024,110.7,93.6857,80.4946,109.0385,74.248,118.2121,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2031,2024,110.7,91.189,76.5158,108.6761,71.5613,116.2,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2032,2024,110.7,88.778,72.9913,107.9792,68.3251,115.3535,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2033,2024,110.7,86.4492,70.01,106.7486,65.4312,114.2187,Combinaison ETS + dérive,log
+NER,Niger,under5_mortality,2034,2024,110.7,84.199,67.2372,105.4397,62.6241,113.2066,Combinaison ETS + dérive,log
+NER,Niger,electricity,2025,2024,21.3,22.0917,18.3482,26.3524,16.1867,29.3954,Combinaison ETS + dérive,logit
+NER,Niger,electricity,2026,2024,21.3,22.8795,19.0352,27.2391,16.8094,30.3422,Combinaison ETS + dérive,logit
+NER,Niger,electricity,2027,2024,21.3,23.6789,19.7347,28.1352,17.4447,31.2966,Combinaison ETS + dérive,logit
+NER,Niger,electricity,2028,2024,21.3,24.4894,19.8437,29.8182,18.0924,32.2576,Combinaison ETS + dérive,logit
+NER,Niger,electricity,2029,2024,21.3,25.3106,20.5515,30.7453,18.7523,33.2246,Combinaison ETS + dérive,logit
+NER,Niger,electricity,2030,2024,21.3,26.1418,21.2709,31.6793,19.3876,34.2492,Combinaison ETS + dérive,logit
+NER,Niger,electricity,2031,2024,21.3,26.9826,22.0017,32.6195,18.0662,38.2454,Combinaison ETS + dérive,logit
+NER,Niger,electricity,2032,2024,21.3,27.8324,21.9719,34.5637,18.7072,39.2593,Combinaison ETS + dérive,logit
+NER,Niger,electricity,2033,2024,21.3,28.6908,22.0669,36.3749,17.8619,42.6739,Combinaison ETS + dérive,logit
+NER,Niger,electricity,2034,2024,21.3,29.557,19.2027,42.554,16.7289,46.7049,Combinaison ETS + dérive,logit
+NER,Niger,internet,2025,2024,15.5576,17.4282,11.8222,24.9406,7.3656,35.9088,Combinaison ETS + dérive,logit
+NER,Niger,internet,2026,2024,15.5576,19.4196,12.012,29.8459,6.1642,46.9249,Combinaison ETS + dérive,logit
+NER,Niger,internet,2027,2024,15.5576,21.3905,10.9751,37.524,5.705,55.0327,Combinaison ETS + dérive,logit
+NER,Niger,internet,2028,2024,15.5576,23.3426,12.1232,40.1956,6.3411,57.7977,Combinaison ETS + dérive,logit
+NER,Niger,internet,2029,2024,15.5576,25.2798,12.4081,44.6913,5.8628,64.7629,Combinaison ETS + dérive,logit
+NER,Niger,internet,2030,2024,15.5576,27.207,11.4511,51.9283,5.4532,70.7773,Combinaison ETS + dérive,logit
+NER,Niger,internet,2031,2024,15.5576,29.1289,10.883,58.0418,5.5679,74.1276,Combinaison ETS + dérive,logit
+NER,Niger,internet,2032,2024,15.5576,31.0501,8.6149,68.2662,4.3728,81.6003,Combinaison ETS + dérive,logit
+NER,Niger,internet,2033,2024,15.5576,32.9741,8.5764,72.0668,3.5081,86.9401,Combinaison ETS + dérive,logit
+NER,Niger,internet,2034,2024,15.5576,34.9035,8.9285,74.5704,3.13,89.8964,Combinaison ETS + dérive,logit
+NER,Niger,population,2026,2025,27917831.0,28858672.1563,28584674.9189,29135295.783,28309233.6755,29418774.389,Combinaison ETS + dérive,log
+NER,Niger,population,2027,2025,27917831.0,29821799.5767,29346119.0046,30305190.6065,28806904.6593,30872450.2168,Combinaison ETS + dérive,log
+NER,Niger,population,2028,2025,27917831.0,30807533.0888,30125055.3852,31505472.2017,29302369.5256,32390011.8106,Combinaison ETS + dérive,log
+NER,Niger,population,2029,2025,27917831.0,31816196.6634,30905967.3896,32753233.6189,29914137.1742,33839196.6391,Combinaison ETS + dérive,log
+NER,Niger,population,2030,2025,27917831.0,32848118.4767,31691781.7047,34046646.4622,30652820.5976,35200639.4982,Combinaison ETS + dérive,log
+NER,Niger,population,2031,2025,27917831.0,33903631.0767,32459997.7499,35411468.8807,31429708.7789,36572282.8764,Combinaison ETS + dérive,log
+NER,Niger,population,2032,2025,27917831.0,34983071.5534,33326061.3624,36722470.2012,32064247.1655,38167597.9788,Combinaison ETS + dérive,log
+NER,Niger,population,2033,2025,27917831.0,36086781.7081,34185170.1155,38094173.8669,32808143.5078,39693066.2577,Combinaison ETS + dérive,log
+NER,Niger,population,2034,2025,27917831.0,37215108.2261,35011988.0336,39556859.1808,33754778.2643,41030169.6974,Combinaison ETS + dérive,log
+NGA,Nigeria,life_expectancy,2025,2024,54.635,54.8724,54.5435,55.2014,54.1404,55.6045,Combinaison ETS + dérive,identity
+NGA,Nigeria,life_expectancy,2026,2024,54.635,55.1025,54.6213,55.5838,53.6604,56.5447,Combinaison ETS + dérive,identity
+NGA,Nigeria,life_expectancy,2027,2024,54.635,55.3258,54.5739,56.0777,53.4275,57.2242,Combinaison ETS + dérive,identity
+NGA,Nigeria,life_expectancy,2028,2024,54.635,55.5427,54.5628,56.5226,53.0356,58.0499,Combinaison ETS + dérive,identity
+NGA,Nigeria,life_expectancy,2029,2024,54.635,55.7537,54.397,57.1104,52.9009,58.6065,Combinaison ETS + dérive,identity
+NGA,Nigeria,life_expectancy,2030,2024,54.635,55.9592,54.045,57.8734,52.8065,59.1119,Combinaison ETS + dérive,identity
+NGA,Nigeria,life_expectancy,2031,2024,54.635,56.1595,53.9861,58.333,52.2739,60.0452,Combinaison ETS + dérive,identity
+NGA,Nigeria,life_expectancy,2032,2024,54.635,56.3551,54.0916,58.6186,51.8923,60.8179,Combinaison ETS + dérive,identity
+NGA,Nigeria,life_expectancy,2033,2024,54.635,56.5462,54.2827,58.8097,51.2867,61.8058,Combinaison ETS + dérive,identity
+NGA,Nigeria,life_expectancy,2034,2024,54.635,56.7332,54.4697,58.9967,51.0741,62.3923,Combinaison ETS + dérive,identity
+NGA,Nigeria,gdp_pc,2026,2025,2368.5387,2396.6101,2218.937,2588.5097,2168.3261,2648.9281,Combinaison ETS + dérive,log
+NGA,Nigeria,gdp_pc,2027,2025,2368.5387,2422.1197,2226.6723,2634.7226,2102.5878,2790.2112,Combinaison ETS + dérive,log
+NGA,Nigeria,gdp_pc,2028,2025,2368.5387,2445.5623,2160.4417,2768.3113,2064.395,2897.1079,Combinaison ETS + dérive,log
+NGA,Nigeria,gdp_pc,2029,2025,2368.5387,2467.3445,2137.3865,2848.2397,2074.5761,2934.4737,Combinaison ETS + dérive,log
+NGA,Nigeria,gdp_pc,2030,2025,2368.5387,2487.7985,2155.1052,2871.8512,2032.1345,3045.6358,Combinaison ETS + dérive,log
+NGA,Nigeria,gdp_pc,2031,2025,2368.5387,2507.1949,2089.0307,3009.0635,1912.9765,3285.9923,Combinaison ETS + dérive,log
+NGA,Nigeria,gdp_pc,2032,2025,2368.5387,2525.7534,2047.9713,3114.9998,1874.9497,3402.4542,Combinaison ETS + dérive,log
+NGA,Nigeria,gdp_pc,2033,2025,2368.5387,2543.6526,2056.8669,3145.6428,1856.5848,3484.9841,Combinaison ETS + dérive,log
+NGA,Nigeria,gdp_pc,2034,2025,2368.5387,2561.0369,1982.5677,3308.2904,1810.6074,3622.4914,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2025,2024,115.6,114.0305,109.2822,118.9852,105.2982,123.487,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2026,2024,115.6,112.4937,105.2977,120.1815,99.3446,127.3832,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2027,2024,115.6,110.9886,102.1861,120.5494,94.2023,130.7661,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2028,2024,115.6,109.5143,98.4664,121.8017,90.3691,132.7156,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2029,2024,115.6,108.0699,95.3368,122.5035,87.0395,134.1816,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2030,2024,115.6,106.6544,91.6373,124.1325,84.526,134.5759,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2031,2024,115.6,105.2672,88.3286,125.454,82.6093,134.1395,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2032,2024,115.6,103.9073,85.4302,126.3806,79.9688,135.0116,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2033,2024,115.6,102.5739,83.0684,126.6596,77.6356,135.5231,Combinaison ETS + dérive,log
+NGA,Nigeria,under5_mortality,2034,2024,115.6,101.2664,80.8664,126.8127,75.3183,136.1541,Combinaison ETS + dérive,log
+NGA,Nigeria,electricity,2025,2024,62.5,61.9867,56.3748,67.2956,52.6204,70.5381,Combinaison ETS + dérive,logit
+NGA,Nigeria,electricity,2026,2024,62.5,62.7011,57.1216,67.9617,53.3784,71.1665,Combinaison ETS + dérive,logit
+NGA,Nigeria,electricity,2027,2024,62.5,63.4033,57.8583,68.6145,54.1277,71.7811,Combinaison ETS + dérive,logit
+NGA,Nigeria,electricity,2028,2024,62.5,64.0935,57.673,70.0459,54.8684,72.3822,Combinaison ETS + dérive,logit
+NGA,Nigeria,electricity,2029,2024,62.5,64.7719,58.3939,70.6633,55.6003,72.97,Combinaison ETS + dérive,logit
+NGA,Nigeria,electricity,2030,2024,62.5,65.4385,59.105,71.2679,56.266,73.5902,Combinaison ETS + dérive,logit
+NGA,Nigeria,electricity,2031,2024,62.5,66.0935,59.8064,71.8599,53.7704,76.5635,Combinaison ETS + dérive,logit
+NGA,Nigeria,electricity,2032,2024,62.5,66.7371,59.4307,73.3183,54.4868,77.0773,Combinaison ETS + dérive,logit
+NGA,Nigeria,electricity,2033,2024,62.5,67.3693,59.2332,74.5786,52.7386,79.2526,Combinaison ETS + dérive,logit
+NGA,Nigeria,electricity,2034,2024,62.5,67.9904,54.6099,78.9472,50.4212,81.6051,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2025,2024,41.2114,43.97,33.2661,55.2658,22.8177,67.5655,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2026,2024,41.2114,46.6592,33.1334,60.6945,19.2532,76.2417,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2027,2024,41.2114,49.3168,30.596,68.2312,17.7867,81.3999,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2028,2024,41.2114,51.9359,32.8656,70.4583,19.3713,82.9348,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2029,2024,41.2114,54.5093,33.4093,74.1054,18.0715,86.6832,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2030,2024,41.2114,57.0299,31.4698,79.3211,16.9994,89.5838,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2031,2024,41.2114,59.4909,30.3789,83.1727,17.4014,91.1011,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2032,2024,41.2114,61.8859,25.3676,88.5798,14.1539,94.1143,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2033,2024,41.2114,64.2088,25.4891,90.3921,11.7058,96.0436,Combinaison ETS + dérive,logit
+NGA,Nigeria,internet,2034,2024,41.2114,66.4542,26.5903,91.55,10.6648,97.0478,Combinaison ETS + dérive,logit
+NGA,Nigeria,population,2026,2025,237527782.0,243025364.3242,240717972.0064,245354874.057,238398419.3889,247742111.1108,Combinaison ETS + dérive,log
+NGA,Nigeria,population,2027,2025,237527782.0,248599943.095,244634583.3632,252629578.6033,240139594.5476,257358357.8471,Combinaison ETS + dérive,log
+NGA,Nigeria,population,2028,2025,237527782.0,254252030.7429,248619598.5204,260012064.7029,241830039.9453,267312097.1717,Combinaison ETS + dérive,log
+NGA,Nigeria,population,2029,2025,237527782.0,259982155.189,252544328.1336,267639037.9314,244439708.9768,276512851.7769,Combinaison ETS + dérive,log
+NGA,Nigeria,population,2030,2025,237527782.0,265790857.6834,256434347.8847,275488758.081,248027584.3756,284826303.5175,Combinaison ETS + dérive,log
+NGA,Nigeria,population,2031,2025,237527782.0,271678693.1242,260110480.4247,283761393.1477,251854504.5223,293063300.3276,Combinaison ETS + dérive,log
+NGA,Nigeria,population,2032,2025,237527782.0,277646230.3664,264495222.9575,291451121.0249,254480723.3826,302920504.9877,Combinaison ETS + dérive,log
+NGA,Nigeria,population,2033,2025,237527782.0,283694052.5233,268744647.963,299475044.6088,257919236.5441,312044640.4677,Combinaison ETS + dérive,log
+NGA,Nigeria,population,2034,2025,237527782.0,289822757.2583,272665360.7272,308059778.4802,262874498.3829,319533584.0546,Combinaison ETS + dérive,log
+SEN,Sénégal,life_expectancy,2025,2024,68.924,69.286,68.9571,69.615,68.554,70.0181,Combinaison ETS + dérive,identity
+SEN,Sénégal,life_expectancy,2026,2024,68.924,69.6326,69.1513,70.1138,68.1904,71.0747,Combinaison ETS + dérive,identity
+SEN,Sénégal,life_expectancy,2027,2024,68.924,69.9649,69.213,70.7168,68.0665,71.8632,Combinaison ETS + dérive,identity
+SEN,Sénégal,life_expectancy,2028,2024,68.924,70.2842,69.3043,71.2641,67.7771,72.7913,Combinaison ETS + dérive,identity
+SEN,Sénégal,life_expectancy,2029,2024,68.924,70.5916,69.235,71.9483,67.7389,73.4444,Combinaison ETS + dérive,identity
+SEN,Sénégal,life_expectancy,2030,2024,68.924,70.8882,68.974,72.8025,67.7355,74.0409,Combinaison ETS + dérive,identity
+SEN,Sénégal,life_expectancy,2031,2024,68.924,71.1749,69.0014,73.3483,67.2892,75.0605,Combinaison ETS + dérive,identity
+SEN,Sénégal,life_expectancy,2032,2024,68.924,71.4524,69.189,73.7159,66.9897,75.9152,Combinaison ETS + dérive,identity
+SEN,Sénégal,life_expectancy,2033,2024,68.924,71.7217,69.4582,73.9852,66.4621,76.9813,Combinaison ETS + dérive,identity
+SEN,Sénégal,life_expectancy,2034,2024,68.924,71.9833,69.7198,74.2468,66.3242,77.6425,Combinaison ETS + dérive,identity
+SEN,Sénégal,gdp_pc,2026,2025,1582.2585,1614.2861,1494.6108,1743.5441,1460.5208,1784.2401,Combinaison ETS + dérive,log
+SEN,Sénégal,gdp_pc,2027,2025,1582.2585,1646.5238,1513.6614,1791.0484,1429.3104,1896.7474,Combinaison ETS + dérive,log
+SEN,Sénégal,gdp_pc,2028,2025,1582.2585,1678.9659,1483.2203,1900.5446,1417.2809,1988.968,Combinaison ETS + dérive,log
+SEN,Sénégal,gdp_pc,2029,2025,1582.2585,1711.6081,1482.7147,1975.8367,1439.1428,2035.6577,Combinaison ETS + dérive,log
+SEN,Sénégal,gdp_pc,2030,2025,1582.2585,1744.4463,1511.1615,2013.7444,1424.9343,2135.6023,Combinaison ETS + dérive,log
+SEN,Sénégal,gdp_pc,2031,2025,1582.2585,1777.4767,1481.0191,2133.2767,1356.2054,2329.6055,Combinaison ETS + dérive,log
+SEN,Sénégal,gdp_pc,2032,2025,1582.2585,1810.6954,1468.1767,2233.1221,1344.1386,2439.1962,Combinaison ETS + dérive,log
+SEN,Sénégal,gdp_pc,2033,2025,1582.2585,1844.0985,1491.1884,2280.5297,1345.9878,2526.5455,Combinaison ETS + dérive,log
+SEN,Sénégal,gdp_pc,2034,2025,1582.2585,1877.6825,1453.5647,2425.5485,1327.4881,2655.9121,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2025,2024,36.5,35.0065,33.5488,36.5275,32.3257,37.9095,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2026,2024,36.5,33.5891,31.4404,35.8845,29.6629,38.0349,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2027,2024,36.5,32.2431,29.6859,35.0206,27.3666,37.9886,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2028,2024,36.5,30.9644,27.8407,34.4386,25.5512,37.5244,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2029,2024,36.5,29.7488,26.2438,33.7221,23.9597,36.9367,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2030,2024,36.5,28.5928,24.5669,33.2784,22.6604,36.0782,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2031,2024,36.5,27.4927,23.0689,32.7649,21.5752,35.0334,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2032,2024,36.5,26.4455,21.7429,32.1652,20.3529,34.3618,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2033,2024,36.5,25.4479,20.6087,31.4234,19.2609,33.6224,Combinaison ETS + dérive,log
+SEN,Sénégal,under5_mortality,2034,2024,36.5,24.4973,19.5624,30.6772,18.2202,32.937,Combinaison ETS + dérive,log
+SEN,Sénégal,electricity,2025,2024,82.9,79.7195,75.6992,83.2222,72.8057,85.2322,Combinaison ETS + dérive,logit
+SEN,Sénégal,electricity,2026,2024,82.9,80.9347,77.086,84.2689,74.3016,86.1744,Combinaison ETS + dérive,logit
+SEN,Sénégal,electricity,2027,2024,82.9,82.0833,78.4046,85.2532,75.7299,87.0577,Combinaison ETS + dérive,logit
+SEN,Sénégal,electricity,2028,2024,82.9,83.1676,79.0425,86.6182,77.0914,87.8854,Combinaison ETS + dérive,logit
+SEN,Sénégal,electricity,2029,2024,82.9,84.19,80.256,87.4626,78.387,88.6603,Combinaison ETS + dérive,logit
+SEN,Sénégal,electricity,2030,2024,82.9,85.1532,81.4059,88.2542,79.5802,89.4076,Combinaison ETS + dérive,logit
+SEN,Sénégal,electricity,2031,2024,82.9,86.0598,82.4943,88.9959,78.6491,91.1865,Combinaison ETS + dérive,logit
+SEN,Sénégal,electricity,2032,2024,82.9,86.9124,82.9023,90.0943,79.8488,91.7556,Combinaison ETS + dérive,logit
+SEN,Sénégal,electricity,2033,2024,82.9,87.7137,83.4003,91.0268,79.418,92.962,Combinaison ETS + dérive,logit
+SEN,Sénégal,electricity,2034,2024,82.9,88.4663,81.2895,93.1231,78.598,94.1245,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2025,2024,60.1178,63.0753,52.0402,72.8938,39.1548,81.9313,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2026,2024,60.1178,65.8129,52.1648,77.2642,34.4152,87.5967,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2027,2024,60.1178,68.4139,49.5279,82.7013,32.5046,90.6903,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2028,2024,60.1178,70.8755,52.4381,84.3049,35.1103,91.6283,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2029,2024,60.1178,73.1966,53.3457,86.706,33.4532,93.6849,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2030,2024,60.1178,75.3774,51.4377,89.8454,32.0844,95.201,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2031,2024,60.1178,77.4197,50.4636,92.0252,32.9692,95.984,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2032,2024,60.1178,79.3262,44.5441,94.8266,28.0381,97.4218,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2033,2024,60.1178,81.1007,45.0026,95.7454,24.077,98.307,Combinaison ETS + dérive,logit
+SEN,Sénégal,internet,2034,2024,60.1178,82.7477,46.7232,96.3278,22.4227,98.7592,Combinaison ETS + dérive,logit
+SEN,Sénégal,population,2026,2025,18931966.0,19393206.2269,19209078.3883,19579099.0155,19023980.1687,19769598.3924,Combinaison ETS + dérive,log
+SEN,Sénégal,population,2027,2025,18931966.0,19861211.7807,19544410.2222,20183148.4764,19185295.3982,20560941.3466,Combinaison ETS + dérive,log
+SEN,Sénégal,population,2028,2025,18931966.0,20336024.0152,19885521.1162,20796732.9763,19342466.9434,21380616.7517,Combinaison ETS + dérive,log
+SEN,Sénégal,population,2029,2025,18931966.0,20817685.5121,20222112.5413,21430799.0422,19573147.1818,22141356.5257,Combinaison ETS + dérive,log
+SEN,Sénégal,population,2030,2025,18931966.0,21306239.8959,20556206.4144,22083639.8192,19882306.1845,22832153.0857,Combinaison ETS + dérive,log
+SEN,Sénégal,population,2031,2025,18931966.0,21801731.8679,20873403.376,22771347.0524,20210875.9953,23517808.5575,Combinaison ETS + dérive,log
+SEN,Sénégal,population,2032,2025,18931966.0,22304207.2385,21247744.8682,23413198.1359,20443248.1761,24334570.3312,Combinaison ETS + dérive,log
+SEN,Sénégal,population,2033,2025,18931966.0,22813712.9599,21611532.5774,24082766.789,20740989.7283,25093571.0318,Combinaison ETS + dérive,log
+SEN,Sénégal,population,2034,2025,18931966.0,23330297.1562,21949152.4756,24798350.0047,21161002.7455,25721974.14,Combinaison ETS + dérive,log
+SLE,Sierra Leone,life_expectancy,2025,2024,61.964,62.502,62.173,62.831,61.7699,63.234,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,life_expectancy,2026,2024,61.964,63.0345,62.5533,63.5158,61.5924,64.4767,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,life_expectancy,2027,2024,61.964,63.5618,62.8099,64.3137,61.6635,65.4602,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,life_expectancy,2028,2024,61.964,64.0839,63.104,65.0638,61.5768,66.5911,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,life_expectancy,2029,2024,61.964,64.6009,63.2443,65.9576,61.7482,67.4537,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,life_expectancy,2030,2024,61.964,65.113,63.1988,67.0272,61.9603,68.2657,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,life_expectancy,2031,2024,61.964,65.6202,63.4467,67.7936,61.7345,69.5058,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,life_expectancy,2032,2024,61.964,66.1226,63.8591,68.3861,61.6598,70.5853,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,life_expectancy,2033,2024,61.964,66.6203,64.3568,68.8838,61.3607,71.8798,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,life_expectancy,2034,2024,61.964,67.1134,64.8499,69.3769,61.4543,72.7725,Combinaison ETS + dérive,identity
+SLE,Sierra Leone,gdp_pc,2026,2025,1165.7241,1168.3819,1081.7638,1261.9358,1057.0902,1291.3906,Combinaison ETS + dérive,log
+SLE,Sierra Leone,gdp_pc,2027,2025,1165.7241,1175.0951,1080.2735,1278.2397,1020.0737,1353.6752,Combinaison ETS + dérive,log
+SLE,Sierra Leone,gdp_pc,2028,2025,1165.7241,1181.0369,1043.3434,1336.9023,996.9596,1399.1021,Combinaison ETS + dérive,log
+SLE,Sierra Leone,gdp_pc,2029,2025,1165.7241,1186.358,1027.7063,1369.5015,997.5056,1410.9648,Combinaison ETS + dérive,log
+SLE,Sierra Leone,gdp_pc,2030,2025,1165.7241,1191.1803,1031.8838,1375.0682,973.0043,1458.2778,Combinaison ETS + dérive,log
+SLE,Sierra Leone,gdp_pc,2031,2025,1165.7241,1195.6025,996.1932,1434.9279,912.2384,1566.9866,Combinaison ETS + dérive,log
+SLE,Sierra Leone,gdp_pc,2032,2025,1165.7241,1199.7042,972.7631,1479.5896,890.5798,1616.1272,Combinaison ETS + dérive,log
+SLE,Sierra Leone,gdp_pc,2033,2025,1165.7241,1203.5496,973.2231,1488.3861,878.458,1648.9481,Combinaison ETS + dérive,log
+SLE,Sierra Leone,gdp_pc,2034,2025,1165.7241,1207.1904,934.5186,1559.4216,853.4621,1707.5259,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2025,2024,90.5,87.6171,83.9686,91.4241,80.9075,94.8831,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2026,2024,90.5,84.85,79.4223,90.6487,74.9321,96.0806,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2027,2024,90.5,82.1978,75.6787,89.2785,69.7659,96.8449,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2028,2024,90.5,79.6545,71.6189,88.5917,65.7294,96.5298,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2029,2024,90.5,77.2147,68.1171,87.5273,62.1887,95.8712,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2030,2024,90.5,74.8731,64.3308,87.1429,59.3386,94.4744,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2031,2024,90.5,72.6248,60.9388,86.5519,56.993,92.5442,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2032,2024,90.5,70.4654,57.935,85.7058,54.2313,91.559,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2033,2024,90.5,68.3903,55.3851,84.4492,51.7629,90.3588,Combinaison ETS + dérive,log
+SLE,Sierra Leone,under5_mortality,2034,2024,90.5,66.3956,53.0203,83.1451,49.3826,89.2697,Combinaison ETS + dérive,log
+SLE,Sierra Leone,electricity,2025,2024,39.2,39.1314,33.7514,44.7891,30.452,48.5573,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,electricity,2026,2024,39.2,40.8354,35.3572,46.5511,31.9766,50.3324,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,electricity,2027,2024,39.2,42.5478,36.9835,48.3075,33.5281,52.0925,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,electricity,2028,2024,39.2,44.2646,37.7425,50.9906,35.1033,53.8335,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,electricity,2029,2024,39.2,45.9817,39.3854,52.7218,36.699,55.5518,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,electricity,2030,2024,39.2,47.6949,41.0396,54.4331,38.2565,57.3009,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,electricity,2031,2024,39.2,49.4006,42.7015,56.1212,36.8108,62.0668,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,electricity,2032,2024,39.2,51.0947,43.2731,58.8632,38.4009,63.6489,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,electricity,2033,2024,39.2,52.7739,44.0224,61.3581,37.6551,67.4004,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,electricity,2034,2024,39.2,54.4345,40.3582,67.8363,36.3862,71.3886,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2025,2024,25.105,27.4847,19.4041,37.3701,12.4944,50.1522,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2026,2024,25.105,29.7988,19.3844,42.8352,10.3706,60.8953,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2027,2024,25.105,32.1082,17.6455,51.0733,9.5148,68.021,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2028,2024,25.105,34.4135,19.2063,53.6641,10.4475,70.2372,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2029,2024,25.105,36.7151,19.5439,58.0818,9.6491,75.913,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2030,2024,25.105,39.0125,18.122,64.8974,8.9845,80.5645,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2031,2024,25.105,41.3047,17.293,70.3127,9.1694,83.0666,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2032,2024,25.105,43.5899,13.9238,78.6841,7.2756,88.3855,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2033,2024,25.105,45.8653,13.9086,81.6283,5.8923,91.9773,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,internet,2034,2024,25.105,48.1276,14.504,83.5371,5.2951,93.901,Combinaison ETS + dérive,logit
+SLE,Sierra Leone,population,2026,2025,8819794.0,8998769.3232,8913330.9523,9085026.6601,8827442.3086,9173421.5304,Combinaison ETS + dérive,log
+SLE,Sierra Leone,population,2027,2025,8819794.0,9175384.4136,9029029.996,9324111.1364,8863127.9053,9498642.0185,Combinaison ETS + dérive,log
+SLE,Sierra Leone,population,2028,2025,8819794.0,9349780.2704,9142655.0667,9561597.8583,8892978.0803,9830046.8432,Combinaison ETS + dérive,log
+SLE,Sierra Leone,population,2029,2025,8819794.0,9522099.3842,9249681.7316,9802540.1644,8952842.1696,10127552.2303,Combinaison ETS + dérive,log
+SLE,Sierra Leone,population,2030,2025,8819794.0,9692484.5003,9351284.5546,10046133.7947,9044718.6113,10386642.1749,Combinaison ETS + dérive,log
+SLE,Sierra Leone,population,2031,2025,8819794.0,9861077.7874,9441188.2333,10299641.6049,9141522.4051,10637271.4324,Combinaison ETS + dérive,log
+SLE,Sierra Leone,population,2032,2025,8819794.0,10028020.1335,9553032.3518,10526624.8553,9191328.8875,10940875.8003,Combinaison ETS + dérive,log
+SLE,Sierra Leone,population,2033,2025,8819794.0,10193450.5562,9656301.4166,10760479.5832,9267332.0495,11212119.4845,Combinaison ETS + dérive,log
+SLE,Sierra Leone,population,2034,2025,8819794.0,10357505.7147,9744345.3325,11009249.0537,9394445.5743,11419292.7919,Combinaison ETS + dérive,log
+TGO,Togo,life_expectancy,2025,2024,62.935,63.2363,62.9073,63.5652,62.5042,63.9683,Combinaison ETS + dérive,identity
+TGO,Togo,life_expectancy,2026,2024,62.935,63.5339,63.0527,64.0151,62.0918,64.9761,Combinaison ETS + dérive,identity
+TGO,Togo,life_expectancy,2027,2024,62.935,63.8281,63.0762,64.58,61.9298,65.7265,Combinaison ETS + dérive,identity
+TGO,Togo,life_expectancy,2028,2024,62.935,64.1189,63.139,65.0988,61.6118,66.626,Combinaison ETS + dérive,identity
+TGO,Togo,life_expectancy,2029,2024,62.935,64.4063,63.0496,65.763,61.5535,67.2591,Combinaison ETS + dérive,identity
+TGO,Togo,life_expectancy,2030,2024,62.935,64.6904,62.7762,66.6047,61.5377,67.8431,Combinaison ETS + dérive,identity
+TGO,Togo,life_expectancy,2031,2024,62.935,64.9713,62.7979,67.1448,61.0857,68.857,Combinaison ETS + dérive,identity
+TGO,Togo,life_expectancy,2032,2024,62.935,65.2491,62.9856,67.5126,60.7863,69.7118,Combinaison ETS + dérive,identity
+TGO,Togo,life_expectancy,2033,2024,62.935,65.5237,63.2602,67.7872,60.2642,70.7833,Combinaison ETS + dérive,identity
+TGO,Togo,life_expectancy,2034,2024,62.935,65.7953,63.5319,68.0588,60.1362,71.4545,Combinaison ETS + dérive,identity
+TGO,Togo,gdp_pc,2026,2025,1096.1836,1110.9657,1028.6041,1199.9222,1005.1431,1227.9296,Combinaison ETS + dérive,log
+TGO,Togo,gdp_pc,2027,2025,1096.1836,1124.6647,1033.9125,1223.3828,976.2962,1295.5809,Combinaison ETS + dérive,log
+TGO,Togo,gdp_pc,2028,2025,1096.1836,1136.945,1004.3921,1286.9914,959.7398,1346.8691,Combinaison ETS + dérive,log
+TGO,Togo,gdp_pc,2029,2025,1096.1836,1148.077,994.5447,1325.3109,965.3185,1365.4363,Combinaison ETS + dérive,log
+TGO,Togo,gdp_pc,2030,2025,1096.1836,1158.2832,1003.386,1337.0926,946.1326,1418.0042,Combinaison ETS + dérive,log
+TGO,Togo,gdp_pc,2031,2025,1096.1836,1167.7455,972.9823,1401.4947,890.9836,1530.4764,Combinaison ETS + dérive,log
+TGO,Togo,gdp_pc,2032,2025,1096.1836,1176.6123,954.0394,1451.1105,873.438,1585.02,Combinaison ETS + dérive,log
+TGO,Togo,gdp_pc,2033,2025,1096.1836,1185.0046,958.227,1465.4521,864.9222,1623.5401,Combinaison ETS + dérive,log
+TGO,Togo,gdp_pc,2034,2025,1096.1836,1193.0202,923.5491,1541.1169,843.444,1687.4827,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2025,2024,56.1,54.3726,52.1084,56.7351,50.2088,58.8816,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2026,2024,56.1,52.714,49.342,56.3165,46.5524,59.6912,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2027,2024,56.1,51.1233,47.0687,55.5271,43.3912,60.2331,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2028,2024,56.1,49.5968,44.5935,55.1615,40.9263,60.1042,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2029,2024,56.1,48.1314,42.4605,54.5598,38.7651,59.7609,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2030,2024,56.1,46.7241,40.1453,54.3811,37.0299,58.9562,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2031,2024,56.1,45.372,38.0712,54.0729,35.6061,57.8165,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2032,2024,56.1,44.0724,36.2353,53.6045,33.9188,57.2653,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2033,2024,56.1,42.8227,34.6795,52.878,32.4114,56.5783,Combinaison ETS + dérive,log
+TGO,Togo,under5_mortality,2034,2024,56.1,41.6206,33.2362,52.1201,30.9559,55.9594,Combinaison ETS + dérive,log
+TGO,Togo,electricity,2025,2024,61.1,62.534,56.9468,67.8061,53.2008,71.0199,Combinaison ETS + dérive,logit
+TGO,Togo,electricity,2026,2024,61.1,64.2125,58.7102,69.3641,54.9964,72.4854,Combinaison ETS + dérive,logit
+TGO,Togo,electricity,2027,2024,61.1,65.843,60.437,70.8664,56.7641,73.8923,Combinaison ETS + dérive,logit
+TGO,Togo,electricity,2028,2024,61.1,67.4236,61.2385,73.0561,58.5001,75.2405,Combinaison ETS + dérive,logit
+TGO,Togo,electricity,2029,2024,61.1,68.953,62.8984,74.4213,60.2011,76.5306,Combinaison ETS + dérive,logit
+TGO,Togo,electricity,2030,2024,61.1,70.43,64.5152,75.7297,61.809,77.8037,Combinaison ETS + dérive,logit
+TGO,Togo,electricity,2031,2024,61.1,71.8539,66.0868,76.9818,60.369,81.055,Combinaison ETS + dérive,logit
+TGO,Togo,electricity,2032,2024,61.1,73.2244,66.6305,78.9274,62.003,82.0892,Combinaison ETS + dérive,logit
+TGO,Togo,electricity,2033,2024,61.1,74.5415,67.3264,80.6219,61.2783,84.417,Combinaison ETS + dérive,logit
+TGO,Togo,electricity,2034,2024,61.1,75.8054,63.96,84.6895,60.0021,86.7442,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2025,2024,39.4832,42.5665,32.009,53.8482,21.8263,66.3,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2026,2024,39.4832,45.538,32.1415,59.613,18.5614,75.4147,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2027,2024,39.4832,48.4308,29.8483,67.4576,17.2741,80.8571,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2028,2024,39.4832,51.2428,32.2562,69.8774,18.9415,82.5384,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2029,2024,39.4832,53.9719,32.9294,73.6878,17.7531,86.4313,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2030,2024,39.4832,56.6163,31.1074,79.0432,16.7629,89.4254,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2031,2024,39.4832,59.1739,30.1017,82.988,17.2134,90.994,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2032,2024,39.4832,61.6428,25.1732,88.4752,14.0293,94.057,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2033,2024,39.4832,64.021,25.3343,90.321,11.6217,96.0125,Combinaison ETS + dérive,logit
+TGO,Togo,internet,2034,2024,39.4832,66.3065,26.4613,91.4986,10.6019,97.0288,Combinaison ETS + dérive,logit
+TGO,Togo,population,2026,2025,8591626.0,8771800.9955,8688517.5642,8855882.7367,8604795.2169,8942048.0982,Combinaison ETS + dérive,log
+TGO,Togo,population,2027,2025,8591626.0,8954185.0287,8811358.9109,9099326.2603,8649456.3736,9269649.5669,Combinaison ETS + dérive,log
+TGO,Togo,population,2028,2025,8591626.0,9138789.5943,8936338.4562,9345827.2264,8692295.7751,9608218.29,Combinaison ETS + dérive,log
+TGO,Togo,population,2029,2025,8591626.0,9325628.4072,9058831.591,9600282.8086,8768116.7664,9918588.8494,Combinaison ETS + dérive,log
+TGO,Togo,population,2030,2025,8591626.0,9514715.604,9179773.5727,9861878.6518,8878830.3249,10196141.8016,Combinaison ETS + dérive,log
+TGO,Togo,population,2031,2025,8591626.0,9706065.7491,9292776.6841,10137735.5261,8997821.478,10470057.9531,Combinaison ETS + dérive,log
+TGO,Togo,population,2032,2025,8591626.0,9899693.8413,9430784.3701,10391918.0319,9073709.5428,10800867.9018,Combinaison ETS + dérive,log
+TGO,Togo,population,2033,2025,8591626.0,10095615.3188,9563621.6576,10657202.0847,9178385.5612,11104507.2128,Combinaison ETS + dérive,log
+TGO,Togo,population,2034,2025,8591626.0,10293846.0658,9684454.3105,10941583.6381,9336705.1179,11349107.1517,Combinaison ETS + dérive,log
