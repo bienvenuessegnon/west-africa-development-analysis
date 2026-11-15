@@ -4,6 +4,8 @@
 ![Python](https://img.shields.io/badge/python-3.11%20|%203.12-blue)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
 
+**Démo en ligne : [west-africa-development.onrender.com](https://west-africa-development.onrender.com)** — explorer l'historique et les prévisions 2025–2034 de chaque pays (hébergement gratuit : le premier chargement peut prendre ~1 minute).
+
 Analyse exploratoire et modélisation du développement du **Bénin** et de ses **15 voisins d'Afrique de l'Ouest**
 à partir des *World Development Indicators* de la Banque mondiale : santé, revenu, électricité, Internet, eau,
 démographie, puis **prévisions à 10 ans (2025–2034)** avec intervalles de prédiction et backtest. Projet Python
@@ -249,7 +251,9 @@ pip install -r requirements-app.txt
 streamlit run app.py
 ```
 
-L'application lit `data/processed/panel.csv` et `data/processed/forecasts_2025_2034.csv` ; elle n'est pas déployée.
+L'application lit `data/processed/panel.csv` et `data/processed/forecasts_2025_2034.csv`.
+Elle est déployée sur Render (offre gratuite, redéploiement automatique à chaque push sur `main`) :
+<https://west-africa-development.onrender.com>.
 
 ## Limites
 
