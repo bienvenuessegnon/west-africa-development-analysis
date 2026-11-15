@@ -1,2 +1,7 @@
--r requirements.txt
-streamlit>=1.45
+# Dépendances de l'application Streamlit (déploiement Render) — python -m src.forecast n'est pas nécessaire :
+# l'app lit les fichiers déjà produits dans data/processed/.
+streamlit>=1.45,<2
+pandas>=2.2,<4
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+requests>=2.31,<3
